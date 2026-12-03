@@ -1,0 +1,226 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep83_hanakami2x_voice/hook.mp3",
+   "dur": 3.271,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.516,
+     "text": "鼻をかむ勢いが"
+    },
+    {
+     "t": 1.722,
+     "text": "毎日[2倍]に"
+    },
+    {
+     "t": 2.582,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "fact": {
+   "file": "ep83_hanakami2x_voice/fact.mp3",
+   "dur": 3.146,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "実は、"
+    },
+    {
+     "t": 0.393,
+     "text": "鼻をかむ圧は"
+    },
+    {
+     "t": 1.573,
+     "text": "くしゃみの[14倍]。"
+    }
+   ]
+  },
+  "d1": {
+   "file": "ep83_hanakami2x_voice/d1.mp3",
+   "dur": 3.332,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1日目は"
+    },
+    {
+     "t": 0.833,
+     "text": "[100グラム]。"
+    },
+    {
+     "t": 2.083,
+     "text": "みかん1個分。"
+    }
+   ]
+  },
+  "d5": {
+   "file": "ep83_hanakami2x_voice/d5.mp3",
+   "dur": 4.515,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "5日目。"
+    },
+    {
+     "t": 0.677,
+     "text": "[1.6キロ]。"
+    },
+    {
+     "t": 1.58,
+     "text": "ティッシュの箱が"
+    },
+    {
+     "t": 3.386,
+     "text": "飛んでいく。"
+    }
+   ]
+  },
+  "d8": {
+   "file": "ep83_hanakami2x_voice/d8.mp3",
+   "dur": 4.208,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "8日目。"
+    },
+    {
+     "t": 0.789,
+     "text": "[13キロ]。"
+    },
+    {
+     "t": 1.841,
+     "text": "こたつの机が"
+    },
+    {
+     "t": 3.419,
+     "text": "ずれる。"
+    }
+   ]
+  },
+  "d11": {
+   "file": "ep83_hanakami2x_voice/d11.mp3",
+   "dur": 3.527,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "11日目、"
+    },
+    {
+     "t": 0.882,
+     "text": "[100キロ]。"
+    },
+    {
+     "t": 1.984,
+     "text": "自分が[ふっとぶ]。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep83_hanakami2x_voice/but.mp3",
+   "dur": 1.529,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "ear": {
+   "file": "ep83_hanakami2x_voice/ear.mp3",
+   "dur": 3.755,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "鼻の中は"
+    },
+    {
+     "t": 1.073,
+     "text": "大気の[1.4倍]。"
+    },
+    {
+     "t": 2.682,
+     "text": "耳が[キーン]。"
+    }
+   ]
+  },
+  "sinus": {
+   "file": "ep83_hanakami2x_voice/sinus.mp3",
+   "dur": 2.678,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1回で[1mL]、"
+    },
+    {
+     "t": 1.46,
+     "text": "鼻水が[奥へ]。"
+    }
+   ]
+  },
+  "count": {
+   "file": "ep83_hanakami2x_voice/count.mp3",
+   "dur": 3.478,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "風邪の日は"
+    },
+    {
+     "t": 1.087,
+     "text": "1日[20回]。"
+    },
+    {
+     "t": 2.174,
+     "text": "毎回[ふっとぶ]。"
+    }
+   ]
+  },
+  "d17": {
+   "file": "ep83_hanakami2x_voice/d17.mp3",
+   "dur": 3.852,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "17日目、"
+    },
+    {
+     "t": 1.101,
+     "text": "[6.7トン]。"
+    },
+    {
+     "t": 2.201,
+     "text": "家ごと[後ろへ]。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep83_hanakami2x_voice/cta.mp3",
+   "dur": 2.211,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.885,
+     "text": "強い鼻、"
+    },
+    {
+     "t": 1.548,
+     "text": "[ほしい]？"
+    }
+   ]
+  }
+ }
+}
