@@ -1,0 +1,226 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep84_akuryoku10x_voice/hook.mp3",
+   "dur": 2.88,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.508,
+     "text": "握力が"
+    },
+    {
+     "t": 1.016,
+     "text": "一発で[10倍]に"
+    },
+    {
+     "t": 2.202,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "fact": {
+   "file": "ep84_akuryoku10x_voice/fact.mp3",
+   "dur": 4.937,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ふつうは約[45キロ]。"
+    },
+    {
+     "t": 2.02,
+     "text": "それが[450キロ]、"
+    },
+    {
+     "t": 3.815,
+     "text": "大人7人分。"
+    }
+   ]
+  },
+  "bottle": {
+   "file": "ep84_akuryoku10x_voice/bottle.mp3",
+   "dur": 3.688,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ペットボトルは"
+    },
+    {
+     "t": 1.519,
+     "text": "中が[4気圧]。"
+    },
+    {
+     "t": 2.603,
+     "text": "水が[噴水]に。"
+    }
+   ]
+  },
+  "x100": {
+   "file": "ep84_akuryoku10x_voice/x100.mp3",
+   "dur": 3.443,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "100倍なら"
+    },
+    {
+     "t": 1.291,
+     "text": "[4.5トン]。"
+    },
+    {
+     "t": 2.152,
+     "text": "ゾウを[片手]で。"
+    }
+   ]
+  },
+  "onigiri": {
+   "file": "ep84_akuryoku10x_voice/onigiri.mp3",
+   "dur": 2.357,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "おにぎりは"
+    },
+    {
+     "t": 0.786,
+     "text": "[44気圧]で"
+    },
+    {
+     "t": 1.571,
+     "text": "[カッチカチ]。"
+    }
+   ]
+  },
+  "x1000": {
+   "file": "ep84_akuryoku10x_voice/x1000.mp3",
+   "dur": 3.579,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1000倍で"
+    },
+    {
+     "t": 1.193,
+     "text": "[45トン]。"
+    },
+    {
+     "t": 1.989,
+     "text": "コンクリートも"
+    },
+    {
+     "t": 3.182,
+     "text": "[粉々]。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep84_akuryoku10x_voice/but.mp3",
+   "dur": 1.529,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "egg": {
+   "file": "ep84_akuryoku10x_voice/egg.mp3",
+   "dur": 3.347,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "力加減も[10倍]。"
+    },
+    {
+     "t": 1.562,
+     "text": "卵は毎回"
+    },
+    {
+     "t": 2.455,
+     "text": "[グシャッ]。"
+    }
+   ]
+  },
+  "shake": {
+   "file": "ep84_akuryoku10x_voice/shake.mp3",
+   "dur": 2.919,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "握手は"
+    },
+    {
+     "t": 0.584,
+     "text": "[100キロ]。"
+    },
+    {
+     "t": 1.557,
+     "text": "相手が[いたたた]。"
+    }
+   ]
+  },
+  "arm": {
+   "file": "ep84_akuryoku10x_voice/arm.mp3",
+   "dur": 3.489,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "筋肉も[10倍]。"
+    },
+    {
+     "t": 1.232,
+     "text": "腕の太さは"
+    },
+    {
+     "t": 2.258,
+     "text": "[ウエスト]なみ。"
+    }
+   ]
+  },
+  "arm1000": {
+   "file": "ep84_akuryoku10x_voice/arm1000.mp3",
+   "dur": 4.181,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1000倍なら"
+    },
+    {
+     "t": 1.394,
+     "text": "腕の太さ[2.6m]。"
+    },
+    {
+     "t": 2.788,
+     "text": "ドアを[通れない]。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep84_akuryoku10x_voice/cta.mp3",
+   "dur": 2.753,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.918,
+     "text": "[最強の握力]、"
+    },
+    {
+     "t": 2.065,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
