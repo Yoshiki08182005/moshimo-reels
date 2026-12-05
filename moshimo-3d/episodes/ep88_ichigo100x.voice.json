@@ -1,0 +1,208 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep88_ichigo100x_voice/hook.mp3",
+   "dur": 2.895,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.457,
+     "text": "いちごが"
+    },
+    {
+     "t": 1.067,
+     "text": "一発で[100倍]に"
+    },
+    {
+     "t": 2.285,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "size": {
+   "file": "ep88_ichigo100x_voice/size.mp3",
+   "dur": 4.09,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "3.5センチが"
+    },
+    {
+     "t": 1.444,
+     "text": "[3.5m]。"
+    },
+    {
+     "t": 2.166,
+     "text": "天井を[突き抜ける]。"
+    }
+   ]
+  },
+  "weight": {
+   "file": "ep88_ichigo100x_voice/weight.mp3",
+   "dur": 4.624,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "重さは[100万倍]。"
+    },
+    {
+     "t": 1.608,
+     "text": "15グラムが"
+    },
+    {
+     "t": 2.814,
+     "text": "[15トン]、"
+    },
+    {
+     "t": 3.619,
+     "text": "ゾウ3頭分。"
+    }
+   ]
+  },
+  "cake": {
+   "file": "ep88_ichigo100x_voice/cake.mp3",
+   "dur": 3.569,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ケーキに乗せたら"
+    },
+    {
+     "t": 1.19,
+     "text": "[ペシャンコ]。"
+    },
+    {
+     "t": 2.039,
+     "text": "いちご[100万個]分。"
+    }
+   ]
+  },
+  "vitc": {
+   "file": "ep88_ichigo100x_voice/vitc.mp3",
+   "dur": 3.002,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ビタミンCは"
+    },
+    {
+     "t": 1.201,
+     "text": "[9万3千人]の"
+    },
+    {
+     "t": 2.402,
+     "text": "1日分。"
+    }
+   ]
+  },
+  "seed": {
+   "file": "ep88_ichigo100x_voice/seed.mp3",
+   "dur": 3.739,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "表面のつぶつぶは"
+    },
+    {
+     "t": 1.424,
+     "text": "1個[10センチ]。"
+    },
+    {
+     "t": 2.67,
+     "text": "[こぶし]サイズ。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep88_ichigo100x_voice/but.mp3",
+   "dur": 1.53,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "fridge": {
+   "file": "ep88_ichigo100x_voice/fridge.mp3",
+   "dur": 3.404,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "冷やすには"
+    },
+    {
+     "t": 1.001,
+     "text": "冷蔵庫[40台]。"
+    },
+    {
+     "t": 2.202,
+     "text": "入りきらない。"
+    }
+   ]
+  },
+  "eat": {
+   "file": "ep88_ichigo100x_voice/eat.mp3",
+   "dur": 2.849,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "毎日10粒"
+    },
+    {
+     "t": 0.89,
+     "text": "食べても"
+    },
+    {
+     "t": 1.602,
+     "text": "[270年]かかる。"
+    }
+   ]
+  },
+  "squash": {
+   "file": "ep88_ichigo100x_voice/squash.mp3",
+   "dur": 3.633,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "底には[100倍]の重み。"
+    },
+    {
+     "t": 1.817,
+     "text": "自分の重さで"
+    },
+    {
+     "t": 2.907,
+     "text": "[ぐしゃっ]。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep88_ichigo100x_voice/cta.mp3",
+   "dur": 2.294,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.706,
+     "text": "[巨大いちご]、"
+    },
+    {
+     "t": 1.588,
+     "text": "食べたい？"
+    }
+   ]
+  }
+ }
+}
