@@ -1,0 +1,204 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep90_yukidaruma100x_voice/hook.mp3",
+   "dur": 3.152,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.473,
+     "text": "雪だるまが"
+    },
+    {
+     "t": 1.261,
+     "text": "一発で[100倍]に"
+    },
+    {
+     "t": 2.522,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "size": {
+   "file": "ep90_yukidaruma100x_voice/size.mp3",
+   "dur": 3.936,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1メートルが"
+    },
+    {
+     "t": 1.158,
+     "text": "[100m]。"
+    },
+    {
+     "t": 2.084,
+     "text": "ビル[33階]と同じ。"
+    }
+   ]
+  },
+  "weight": {
+   "file": "ep90_yukidaruma100x_voice/weight.mp3",
+   "dur": 4.735,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "重さは[100万倍]。"
+    },
+    {
+     "t": 1.722,
+     "text": "[5万9千トン]、"
+    },
+    {
+     "t": 3.013,
+     "text": "ゾウ1万2千頭分。"
+    }
+   ]
+  },
+  "nose": {
+   "file": "ep90_yukidaruma100x_voice/nose.mp3",
+   "dur": 3.468,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "鼻のにんじんは"
+    },
+    {
+     "t": 1.517,
+     "text": "[15m]。"
+    },
+    {
+     "t": 2.168,
+     "text": "バスより長い。"
+    }
+   ]
+  },
+  "bucket": {
+   "file": "ep90_yukidaruma100x_voice/bucket.mp3",
+   "dur": 3.989,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "帽子のバケツは"
+    },
+    {
+     "t": 1.47,
+     "text": "[プール28杯]分。"
+    },
+    {
+     "t": 2.729,
+     "text": "落ちたら[ドーン]。"
+    }
+   ]
+  },
+  "shovel": {
+   "file": "ep90_yukidaruma100x_voice/shovel.mp3",
+   "dur": 4.663,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "集める雪は"
+    },
+    {
+     "t": 1.227,
+     "text": "東京ドーム[126個]分。"
+    },
+    {
+     "t": 3.436,
+     "text": "雪かき地獄。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep90_yukidaruma100x_voice/but.mp3",
+   "dur": 1.528,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "shadow": {
+   "file": "ep90_yukidaruma100x_voice/shadow.mp3",
+   "dur": 4.659,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "冬の影は"
+    },
+    {
+     "t": 0.981,
+     "text": "[167m]。"
+    },
+    {
+     "t": 1.962,
+     "text": "近所が[一日じゅう]日かげ。"
+    }
+   ]
+  },
+  "melt": {
+   "file": "ep90_yukidaruma100x_voice/melt.mp3",
+   "dur": 4.29,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "とけるまで[300日]。"
+    },
+    {
+     "t": 1.838,
+     "text": "毎日お風呂[千杯]の"
+    },
+    {
+     "t": 3.473,
+     "text": "水が道に。"
+    }
+   ]
+  },
+  "head": {
+   "file": "ep90_yukidaruma100x_voice/head.mp3",
+   "dur": 2.639,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "頭が落ちたら"
+    },
+    {
+     "t": 0.931,
+     "text": "[1万3千トン]が"
+    },
+    {
+     "t": 2.018,
+     "text": "ゴロゴロ。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep90_yukidaruma100x_voice/cta.mp3",
+   "dur": 2.678,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.765,
+     "text": "[巨大雪だるま]、"
+    },
+    {
+     "t": 1.913,
+     "text": "作りたい？"
+    }
+   ]
+  }
+ }
+}
