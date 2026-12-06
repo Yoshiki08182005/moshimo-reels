@@ -951,6 +951,14 @@
    ],
    "arm": "B",
    "used": "ep89_hashiru10x"
+  },
+  {
+   "slug": "shakkuri2x",
+   "arm": "A",
+   "word": "しゃっくり",
+   "tail": "が毎回2倍強くなったら？",
+   "angles": "1回目1mm浮く（仮定）→ n回目 1mm×2^(n−1)、東京タワー・富士山・脱出速度、10秒に1回で5分半（MSD：ふつうは数分で止まる）",
+   "used": "ep91_shakkuri2x"
   }
  ]
 }
