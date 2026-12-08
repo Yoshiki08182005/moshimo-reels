@@ -1,70 +1,87 @@
 {
- "fetched_at": "2026-12-07T12:54+00:00",
+ "fetched_at": "2026-12-08T00:28+00:00",
  "account": {
   "id": "17841440951283782",
   "biography": "＼「もしも」を3Dで本気で試算／\n🎬 もしも〇〇だったら？を毎日投稿\n📊 数字は試算と実データ（出典はキャプション）\n💬 見たい「もしも」はコメントへ",
   "followers_count": 29,
   "follows_count": 0,
-  "media_count": 93,
+  "media_count": 94,
   "name": "もしもシミュレーション｜もしも〇〇だったら？",
   "username": "moshimo.simulation"
  },
  "posts": [
   {
+   "id": "18460868353127933",
+   "posted": "2026-12-07T13:46:40+0000",
+   "hours": 10.7,
+   "url": "https://www.instagram.com/reel/DgpkXGlhG-W/",
+   "type": "REELS",
+   "title": "もしもまばたきが一発で10倍速くなったら？",
+   "likes": 1,
+   "comments": 0,
+   "views": 227,
+   "reach": 194,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 15366,
+   "ig_reels_video_view_total_time": 2950398
+  },
+  {
    "id": "18123005990004894",
    "posted": "2026-12-07T03:29:14+0000",
-   "hours": 9.4,
+   "hours": 21.0,
    "url": "https://www.instagram.com/reel/Dgodvc5M1PG/",
    "type": "REELS",
    "title": "もしもポップコーンがはじけるたびに2倍になったら？",
    "likes": 1,
    "comments": 0,
-   "views": 360,
-   "reach": 299,
+   "views": 362,
+   "reach": 301,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 14960,
-   "ig_reels_video_view_total_time": 4458183
+   "ig_reels_avg_watch_time": 14916,
+   "ig_reels_video_view_total_time": 4474942
   },
   {
    "id": "17877178500649526",
    "posted": "2026-12-06T19:38:41+0000",
-   "hours": 17.3,
+   "hours": 28.8,
    "url": "https://www.instagram.com/reel/Dgnn23Bs8BJ/",
    "type": "REELS",
    "title": "もしもおにぎりが一発で100倍の大きさになったら？",
    "likes": 1,
    "comments": 0,
-   "views": 318,
-   "reach": 263,
+   "views": 322,
+   "reach": 267,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 19178,
-   "ig_reels_video_view_total_time": 5082366
+   "ig_reels_avg_watch_time": 19082,
+   "ig_reels_video_view_total_time": 5133160
   },
   {
    "id": "18123007762769169",
    "posted": "2026-12-06T12:20:00+0000",
-   "hours": 24.6,
+   "hours": 36.1,
    "url": "https://www.instagram.com/reel/Dgm1pnAvAI1/",
    "type": "REELS",
    "title": "もしもしゃっくりが毎回2倍強くなったら？",
    "likes": 0,
    "comments": 0,
-   "views": 140,
-   "reach": 125,
+   "views": 141,
+   "reach": 126,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 9931,
-   "ig_reels_video_view_total_time": 1231518
+   "ig_reels_avg_watch_time": 9873,
+   "ig_reels_video_view_total_time": 1234150
   },
   {
    "id": "18200991766393114",
    "posted": "2026-12-06T03:17:29+0000",
-   "hours": 33.6,
+   "hours": 45.2,
    "url": "https://www.instagram.com/reel/Dgl3mbvB30R/",
    "type": "REELS",
    "title": "もしも雪だるまが一発で100倍の大きさになったら？",
@@ -81,7 +98,7 @@
   {
    "id": "17923997508459780",
    "posted": "2026-12-05T19:52:16+0000",
-   "hours": 41.0,
+   "hours": 52.6,
    "url": "https://www.instagram.com/reel/DglEnbAvNPi/",
    "type": "REELS",
    "title": "もしも走る速さが一発で10倍になったら？",
@@ -98,7 +115,7 @@
   {
    "id": "17897690100434740",
    "posted": "2026-12-05T12:00:20+0000",
-   "hours": 48.9,
+   "hours": 60.5,
    "url": "https://www.instagram.com/reel/DgkOoSet8do/",
    "type": "REELS",
    "title": "もしもいちごが一発で100倍の大きさになったら？",
@@ -115,7 +132,7 @@
   {
    "id": "18244121788317919",
    "posted": "2026-12-05T03:48:26+0000",
-   "hours": 57.1,
+   "hours": 68.7,
    "url": "https://www.instagram.com/reel/DgjWWICoVy_/",
    "type": "REELS",
    "title": "もしも肺活量が一発で10倍になったら？",
@@ -132,7 +149,7 @@
   {
    "id": "17940621900409777",
    "posted": "2026-12-04T20:09:30+0000",
-   "hours": 64.7,
+   "hours": 76.3,
    "url": "https://www.instagram.com/reel/Dgih0-xS3kW/",
    "type": "REELS",
    "title": "もしも手をこする熱が毎日2倍になったら？",
@@ -149,24 +166,24 @@
   {
    "id": "18061088288572348",
    "posted": "2026-12-04T11:16:55+0000",
-   "hours": 73.6,
+   "hours": 85.2,
    "url": "https://www.instagram.com/reel/Dghk4L4O39f/",
    "type": "REELS",
    "title": "もしもラーメンを食べる量が毎日2倍になったら？",
    "likes": 0,
    "comments": 0,
-   "views": 201,
-   "reach": 174,
+   "views": 203,
+   "reach": 175,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 13274,
-   "ig_reels_video_view_total_time": 2296560
+   "ig_reels_avg_watch_time": 13210,
+   "ig_reels_video_view_total_time": 2298655
   },
   {
    "id": "18102147932553799",
    "posted": "2026-12-04T04:26:09+0000",
-   "hours": 80.5,
+   "hours": 92.0,
    "url": "https://www.instagram.com/reel/Dgg13StIhkU/",
    "type": "REELS",
    "title": "もしも握力が10倍になったら？",
@@ -183,7 +200,7 @@
   {
    "id": "18224109616348681",
    "posted": "2026-12-03T21:49:57+0000",
-   "hours": 87.1,
+   "hours": 98.6,
    "url": "https://www.instagram.com/reel/DggIh6Ug1qF/",
    "type": "REELS",
    "title": "もしも鼻をかむ勢いが毎日2倍になったら？",
@@ -200,7 +217,7 @@
   {
    "id": "17935236603166400",
    "posted": "2026-12-03T14:02:15+0000",
-   "hours": 94.9,
+   "hours": 106.4,
    "url": "https://www.instagram.com/reel/DgfS9fQtP_k/",
    "type": "REELS",
    "title": "もしもジャンプ力が10倍になったら？",
@@ -217,7 +234,7 @@
   {
    "id": "18115298114235555",
    "posted": "2026-12-03T02:26:40+0000",
-   "hours": 106.5,
+   "hours": 118.0,
    "url": "https://www.instagram.com/reel/DgeDZZNAtU-/",
    "type": "REELS",
    "title": "もしもみかんを食べる量が毎日2倍になったら？",
@@ -234,7 +251,7 @@
   {
    "id": "18037707785907163",
    "posted": "2026-12-02T17:35:25+0000",
-   "hours": 115.3,
+   "hours": 126.9,
    "url": "https://www.instagram.com/reel/DgdGmgtupFl/",
    "type": "REELS",
    "title": "もしも寒い日のブルブルが10倍になったら？",
@@ -251,7 +268,7 @@
   {
    "id": "17965987388999337",
    "posted": "2026-12-02T09:16:27+0000",
-   "hours": 123.6,
+   "hours": 135.2,
    "url": "https://www.instagram.com/reel/DgcNgRRAfDa/",
    "type": "REELS",
    "title": "もしもあくびが毎日2倍大きくなったら？",
@@ -268,7 +285,7 @@
   {
    "id": "18138368068679285",
    "posted": "2026-12-01T21:19:21+0000",
-   "hours": 135.6,
+   "hours": 147.2,
    "url": "https://www.instagram.com/reel/Dga7bK3OvB7/",
    "type": "REELS",
    "title": "もしも冬の静電気が毎日2倍になったら？",
@@ -285,7 +302,7 @@
   {
    "id": "18030335666874070",
    "posted": "2026-12-01T10:55:20+0000",
-   "hours": 146.0,
+   "hours": 157.6,
    "url": "https://www.instagram.com/reel/DgZ0BVPQKha/",
    "type": "REELS",
    "title": "もしも爪が伸びる速さが毎日2倍になったら？",
@@ -302,7 +319,7 @@
   {
    "id": "18436588471151008",
    "posted": "2026-12-01T00:51:17+0000",
-   "hours": 156.0,
+   "hours": 167.6,
    "url": "https://www.instagram.com/reel/DgYu3tNumBu/",
    "type": "REELS",
    "title": "もしもこたつに入る時間が毎日2倍になったら？",
@@ -319,14 +336,14 @@
   {
    "id": "18115085261216368",
    "posted": "2026-11-30T13:43:03+0000",
-   "hours": 167.2,
+   "hours": 178.8,
    "url": "https://www.instagram.com/reel/DgXiaFmpMUj/",
    "type": "REELS",
    "title": "もしも飲む水が毎日2倍になったら？",
    "likes": 1,
    "comments": 0,
    "views": 1066,
-   "reach": 867,
+   "reach": 869,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
@@ -336,7 +353,7 @@
   {
    "id": "17919308646556418",
    "posted": "2026-11-30T03:32:59+0000",
-   "hours": 177.4,
+   "hours": 188.9,
    "url": "https://www.instagram.com/reel/DgWcmkkO64i/",
    "type": "REELS",
    "title": "もしも着る服が毎日2倍になったら？",
@@ -353,7 +370,7 @@
   {
    "id": "17968330280988447",
    "posted": "2026-11-29T19:39:23+0000",
-   "hours": 185.2,
+   "hours": 196.8,
    "url": "https://www.instagram.com/reel/DgVmaBlq7Sa/",
    "type": "REELS",
    "title": "もしもエレベーターが法律で禁止になったら？",
@@ -370,7 +387,7 @@
   {
    "id": "18457827844124207",
    "posted": "2026-11-29T12:13:33+0000",
-   "hours": 192.7,
+   "hours": 204.3,
    "url": "https://www.instagram.com/reel/DgUzYg_K7FC/",
    "type": "REELS",
    "title": "もしも食べるお肉が毎日2倍になったら？",
@@ -387,7 +404,7 @@
   {
    "id": "18092006216703850",
    "posted": "2026-11-29T03:32:47+0000",
-   "hours": 201.4,
+   "hours": 212.9,
    "url": "https://www.instagram.com/reel/DgT3v5SBkZ6/",
    "type": "REELS",
    "title": "もしも手洗いが法律で1回1分になったら？",
@@ -404,7 +421,7 @@
   {
    "id": "17977175211190964",
    "posted": "2026-11-28T12:04:26+0000",
-   "hours": 216.8,
+   "hours": 228.4,
    "url": "https://www.instagram.com/reel/DgSNgW8BeXe/",
    "type": "REELS",
    "title": "もしも昼寝が法律で毎日30分になったら？",
@@ -421,7 +438,7 @@
   {
    "id": "18342344911276380",
    "posted": "2026-11-28T04:08:36+0000",
-   "hours": 224.8,
+   "hours": 236.3,
    "url": "https://www.instagram.com/reel/DgRXEdpOOhy/",
    "type": "REELS",
    "title": "もしもごはんをかむ回数が毎日2倍になったら？",
@@ -438,7 +455,7 @@
   {
    "id": "18115199126618275",
    "posted": "2026-11-27T20:30:43+0000",
-   "hours": 232.4,
+   "hours": 244.0,
    "url": "https://www.instagram.com/reel/DgQisbQuNQO/",
    "type": "REELS",
    "title": "もしも大掃除のゴミが毎日2倍に増えたら？",
@@ -455,7 +472,7 @@
   {
    "id": "18093267182257598",
    "posted": "2026-11-27T12:50:56+0000",
-   "hours": 240.1,
+   "hours": 251.6,
    "url": "https://www.instagram.com/reel/DgPuCQzhMHw/",
    "type": "REELS",
    "title": "もしもお風呂につかる時間が毎日2倍になったら？",
@@ -472,7 +489,7 @@
   {
    "id": "18014720813770804",
    "posted": "2026-11-27T04:25:21+0000",
-   "hours": 248.5,
+   "hours": 260.1,
    "url": "https://www.instagram.com/reel/DgO0NDTqeNj/",
    "type": "REELS",
    "title": "もしもブラックフライデーの値引きが毎日2倍になったら？",
@@ -489,7 +506,7 @@
   {
    "id": "18112945462924932",
    "posted": "2026-11-26T20:37:47+0000",
-   "hours": 256.3,
+   "hours": 267.8,
    "url": "https://www.instagram.com/reel/DgN-rDAuNF9/",
    "type": "REELS",
    "title": "もしも歯みがきが法律で1回10分になったら？",
@@ -506,7 +523,7 @@
   {
    "id": "18139223458730954",
    "posted": "2026-11-26T12:50:34+0000",
-   "hours": 264.1,
+   "hours": 275.6,
    "url": "https://www.instagram.com/reel/DgNJMZ2vFRU/",
    "type": "REELS",
    "title": "もしも食べ物の消費税がゼロになったら？",
@@ -523,7 +540,7 @@
   {
    "id": "18058707008587168",
    "posted": "2026-11-26T04:18:46+0000",
-   "hours": 272.6,
+   "hours": 284.2,
    "url": "https://www.instagram.com/reel/DgMOqvLghqH/",
    "type": "REELS",
    "title": "もしもスマホが夜9時から使えない決まりになったら？",
@@ -540,7 +557,7 @@
   {
    "id": "18119266448113346",
    "posted": "2026-11-25T21:02:29+0000",
-   "hours": 279.9,
+   "hours": 291.4,
    "url": "https://www.instagram.com/reel/DgLcuoUhkbm/",
    "type": "REELS",
    "title": "もしも布団から出るのが毎朝2倍おそくなったら？",
@@ -557,7 +574,7 @@
   {
    "id": "18104945681370385",
    "posted": "2026-11-25T12:50:10+0000",
-   "hours": 288.1,
+   "hours": 299.6,
    "url": "https://www.instagram.com/reel/DgKkY57ME9T/",
    "type": "REELS",
    "title": "もしも全員が毎日1万歩歩く決まりになったら？",
@@ -574,7 +591,7 @@
   {
    "id": "17973272489963412",
    "posted": "2026-11-25T05:04:46+0000",
-   "hours": 295.8,
+   "hours": 307.4,
    "url": "https://www.instagram.com/reel/DgJvIxsSbma/",
    "type": "REELS",
    "title": "もしも声が毎回2倍大きくなったら？",
@@ -591,7 +608,7 @@
   {
    "id": "17926315368224291",
    "posted": "2026-11-24T21:28:22+0000",
-   "hours": 303.4,
+   "hours": 315.0,
    "url": "https://www.instagram.com/reel/DgI65AlpPyr/",
    "type": "REELS",
    "title": "もしもスマホが1か月使えなくなったら？",
@@ -608,7 +625,7 @@
   {
    "id": "18119562542603456",
    "posted": "2026-11-24T14:04:11+0000",
-   "hours": 310.8,
+   "hours": 322.4,
    "url": "https://www.instagram.com/reel/DgIICAdsLt0/",
    "type": "REELS",
    "title": "もしもコンビニの値段が毎週10%上がったら？",
@@ -625,7 +642,7 @@
   {
    "id": "18103249133423120",
    "posted": "2026-11-23T23:25:14+0000",
-   "hours": 325.5,
+   "hours": 337.1,
    "url": "https://www.instagram.com/reel/DgGjbBQhw0t/",
    "type": "REELS",
    "title": "もしも夜の電気代が全部タダになったら？",
@@ -642,7 +659,7 @@
   {
    "id": "18118071413040815",
    "posted": "2026-11-23T12:25:17+0000",
-   "hours": 336.5,
+   "hours": 348.1,
    "url": "https://www.instagram.com/reel/DgFX9WJOV4a/",
    "type": "REELS",
    "title": "もしも冬の夜が毎日10分長くなったら？",
@@ -659,7 +676,7 @@
   {
    "id": "17875142349642537",
    "posted": "2026-11-23T02:48:37+0000",
-   "hours": 346.1,
+   "hours": 357.7,
    "url": "https://www.instagram.com/reel/DgEV7QoTn6b/",
    "type": "REELS",
    "title": "もしも昼休みが全員2時間になったら？",
@@ -676,7 +693,7 @@
   {
    "id": "18045832001840125",
    "posted": "2026-11-22T18:54:44+0000",
-   "hours": 354.0,
+   "hours": 365.6,
    "url": "https://www.instagram.com/reel/DgDfudBKrZA/",
    "type": "REELS",
    "title": "もしもこたつのみかんが毎日2倍に増えたら？",
@@ -693,7 +710,7 @@
   {
    "id": "18104728598058350",
    "posted": "2026-11-22T02:12:10+0000",
-   "hours": 370.7,
+   "hours": 382.3,
    "url": "https://www.instagram.com/reel/DgBtAAnN4pp/",
    "type": "REELS",
    "title": "もしもお餅が引っぱるたびに2倍伸びたら？",
@@ -710,7 +727,7 @@
   {
    "id": "18090711053322786",
    "posted": "2026-11-21T18:27:32+0000",
-   "hours": 378.4,
+   "hours": 390.0,
    "url": "https://www.instagram.com/reel/DgA301rRt-I/",
    "type": "REELS",
    "title": "もしも日本人全員が毎晩鍋を食べたら？",
@@ -727,7 +744,7 @@
   {
    "id": "18098267249672205",
    "posted": "2026-11-21T11:25:37+0000",
-   "hours": 385.5,
+   "hours": 397.1,
    "url": "https://www.instagram.com/reel/DgAHf8ah_p4/",
    "type": "REELS",
    "title": "もしも静電気が毎回2倍強くなったら？",
@@ -744,7 +761,7 @@
   {
    "id": "18138647287676551",
    "posted": "2026-11-21T03:34:03+0000",
-   "hours": 393.3,
+   "hours": 404.9,
    "url": "https://www.instagram.com/reel/Df_RkBFOquP/",
    "type": "REELS",
    "title": "もしも雪が毎日2倍積もったら？",
@@ -761,7 +778,7 @@
   {
    "id": "18110226986309891",
    "posted": "2026-11-20T20:59:23+0000",
-   "hours": 399.9,
+   "hours": 411.5,
    "url": "https://www.instagram.com/reel/Df-kZQwx62_/",
    "type": "REELS",
    "title": "もしも大人にも給食が毎日出たら？",
@@ -778,7 +795,7 @@
   {
    "id": "17925822420450297",
    "posted": "2026-11-20T11:51:48+0000",
-   "hours": 409.0,
+   "hours": 420.6,
    "url": "https://www.instagram.com/reel/Df9lrZuqVbT/",
    "type": "REELS",
    "title": "もしも冬が毎日1℃ずつ寒くなったら？",
@@ -795,7 +812,7 @@
   {
    "id": "17937367227148233",
    "posted": "2026-11-20T03:31:25+0000",
-   "hours": 417.4,
+   "hours": 429.0,
    "url": "https://www.instagram.com/reel/Df8sezPym8F/",
    "type": "REELS",
    "title": "もしも残業が法律で完全ゼロになったら？",
@@ -812,7 +829,7 @@
   {
    "id": "17964739029000164",
    "posted": "2026-11-19T19:53:38+0000",
-   "hours": 425.0,
+   "hours": 436.6,
    "url": "https://www.instagram.com/reel/Df74FGoJ2Wm/",
    "type": "REELS",
    "title": "もしも家賃が毎年2倍になったら？",
@@ -829,7 +846,7 @@
   {
    "id": "17883134889547184",
    "posted": "2026-11-19T11:45:52+0000",
-   "hours": 433.1,
+   "hours": 444.7,
    "url": "https://www.instagram.com/reel/Df7AQzZMO7E/",
    "type": "REELS",
    "title": "もしも通勤が全員ゼロになったら？",
@@ -846,7 +863,7 @@
   {
    "id": "17980747197139321",
    "posted": "2026-11-19T03:37:47+0000",
-   "hours": 441.3,
+   "hours": 452.8,
    "url": "https://www.instagram.com/reel/Df6IZZoRMlG/",
    "type": "REELS",
    "title": "もしもお菓子の中身が毎日1割ずつ減ったら？（値段はそのまま）",
@@ -863,7 +880,7 @@
   {
    "id": "17899710117611850",
    "posted": "2026-11-18T21:32:20+0000",
-   "hours": 447.4,
+   "hours": 458.9,
    "url": "https://www.instagram.com/reel/Df5elrGPChN/",
    "type": "REELS",
    "title": "もしも電車が全部タダになったら？",
@@ -880,7 +897,7 @@
   {
    "id": "18131653060934439",
    "posted": "2026-11-18T11:54:23+0000",
-   "hours": 457.0,
+   "hours": 468.6,
    "url": "https://www.instagram.com/reel/Df4ccjdOuGT/",
    "type": "REELS",
    "title": "もしもお米の値段が毎日2倍になったら？",
@@ -897,7 +914,7 @@
   {
    "id": "18080994575724412",
    "posted": "2026-11-18T03:54:09+0000",
-   "hours": 465.0,
+   "hours": 476.6,
    "url": "https://www.instagram.com/reel/Df3lfVKPNSY/",
    "type": "REELS",
    "title": "もしも冬のボーナスが全部1円玉だったら？",
@@ -914,7 +931,7 @@
   {
    "id": "17940422511393542",
    "posted": "2026-11-17T20:13:04+0000",
-   "hours": 472.7,
+   "hours": 484.3,
    "url": "https://www.instagram.com/reel/Df2wt8lNBWU/",
    "type": "REELS",
    "title": "もしも現金が明日から全部なくなったら？",
@@ -931,7 +948,7 @@
   {
    "id": "17997075147047951",
    "posted": "2026-11-17T12:04:21+0000",
-   "hours": 480.8,
+   "hours": 492.4,
    "url": "https://www.instagram.com/reel/Df14yrMxRtu/",
    "type": "REELS",
    "title": "もしも全員が毎日1,000円多く使ったら？",
@@ -948,7 +965,7 @@
   {
    "id": "18015072389969163",
    "posted": "2026-11-17T04:47:07+0000",
-   "hours": 488.1,
+   "hours": 499.7,
    "url": "https://www.instagram.com/reel/Df1GweouYrl/",
    "type": "REELS",
    "title": "もしも週休3日が全員の決まりになったら？",
@@ -965,7 +982,7 @@
   {
    "id": "17920872192462349",
    "posted": "2026-11-16T21:30:57+0000",
-   "hours": 495.4,
+   "hours": 507.0,
    "url": "https://www.instagram.com/reel/Df0UzNmhPxY/",
    "type": "REELS",
    "title": "もしも電気代が毎月2倍になったら？",
@@ -982,7 +999,7 @@
   {
    "id": "17913688611312472",
    "posted": "2026-11-16T11:32:48+0000",
-   "hours": 505.4,
+   "hours": 516.9,
    "url": "https://www.instagram.com/reel/DfzQWMOzmWq/",
    "type": "REELS",
    "title": "もしも捨てた食べ物がお金に戻ったら？",
@@ -999,7 +1016,7 @@
   {
    "id": "18125456012295968",
    "posted": "2026-11-16T02:11:34+0000",
-   "hours": 514.7,
+   "hours": 526.3,
    "url": "https://www.instagram.com/reel/DfyQFSHPbq5/",
    "type": "REELS",
    "title": "もしも物価が毎日1%ずつ上がったら？",
@@ -1012,45 +1029,28 @@
    "total_interactions": 7,
    "ig_reels_avg_watch_time": 21289,
    "ig_reels_video_view_total_time": 26250114
-  },
-  {
-   "id": "18654684043023929",
-   "posted": "2026-11-15T18:23:24+0000",
-   "hours": 522.5,
-   "url": "https://www.instagram.com/reel/DfxahwKhXxS/",
-   "type": "REELS",
-   "title": "もしも給料が毎日払いになったら？",
-   "likes": 4,
-   "comments": 0,
-   "views": 1584,
-   "reach": 1229,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 21356,
-   "ig_reels_video_view_total_time": 26481504
   }
  ],
  "benchmarks": [
   {
    "username": "moshimo_no__tonari",
-   "followers": 1448,
+   "followers": 1449,
    "media_count": 39,
    "recent": [
     {
      "timestamp": "2026-11-10T12:22:00+0000",
      "like_count": 33,
      "comments_count": 3,
-     "view_count": 3081,
+     "view_count": 3085,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/Dfj5HUvMr5q/",
      "title": "もしも毎日が40度だったら？"
     },
     {
      "timestamp": "2026-11-10T06:31:02+0000",
-     "like_count": 80,
+     "like_count": 82,
      "comments_count": 0,
-     "view_count": 3971,
+     "view_count": 3990,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfjO2G4M7Yn/",
      "title": "もしも子どもの頃のお母さんの1日が見てたら？"
@@ -1059,7 +1059,7 @@
      "timestamp": "2026-11-06T12:01:16+0000",
      "like_count": 26,
      "comments_count": 1,
-     "view_count": 3219,
+     "view_count": 3228,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfZjoifMUct/",
      "title": "もしも街にクマが出たら？"
@@ -1068,7 +1068,7 @@
      "timestamp": "2026-11-06T11:56:33+0000",
      "like_count": 48,
      "comments_count": 0,
-     "view_count": 5123,
+     "view_count": 5141,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfZjHJIyTS-/",
      "title": "もしも宝くじで10億円当たったら？"
@@ -1077,7 +1077,7 @@
      "timestamp": "2026-11-05T22:43:02+0000",
      "like_count": 42,
      "comments_count": 1,
-     "view_count": 3768,
+     "view_count": 3773,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfYISehSWzN/",
      "title": "もしも冬が来なかったら？"
@@ -1086,7 +1086,7 @@
      "timestamp": "2026-11-05T22:29:50+0000",
      "like_count": 32,
      "comments_count": 0,
-     "view_count": 4325,
+     "view_count": 4331,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfYGxdkyauN/",
      "title": "もしも大量発生中のカメムシがいなくなったら？"
@@ -1095,7 +1095,7 @@
      "timestamp": "2026-11-05T13:58:22+0000",
      "like_count": 36,
      "comments_count": 0,
-     "view_count": 3689,
+     "view_count": 3694,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfXMPYoyWwV/",
      "title": "もしもコンビニが消えたら？"
@@ -1104,7 +1104,7 @@
      "timestamp": "2026-11-05T13:48:02+0000",
      "like_count": 213,
      "comments_count": 13,
-     "view_count": 34025,
+     "view_count": 34035,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfXLA8RSwU0/",
      "title": "もしも土日がなくなったら？"
@@ -1113,7 +1113,7 @@
      "timestamp": "2026-11-05T11:08:32+0000",
      "like_count": 28,
      "comments_count": 2,
-     "view_count": 4676,
+     "view_count": 4680,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfW4z8TSL8c/",
      "title": "もしも月がなくなったら？"
@@ -1122,7 +1122,7 @@
      "timestamp": "2026-11-04T09:30:04+0000",
      "like_count": 74,
      "comments_count": 5,
-     "view_count": 4306,
+     "view_count": 4312,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfUIxC3skHS/",
      "title": "もしも音楽が消えたら？"
@@ -1131,7 +1131,7 @@
      "timestamp": "2026-11-04T09:24:58+0000",
      "like_count": 22,
      "comments_count": 0,
-     "view_count": 3703,
+     "view_count": 3706,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfUIL39sT1g/",
      "title": "もしもデジタル機器がなくなったら？"
@@ -1140,7 +1140,7 @@
      "timestamp": "2026-11-04T07:52:47+0000",
      "like_count": 72,
      "comments_count": 0,
-     "view_count": 6753,
+     "view_count": 6756,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfT9Xz_sHNM/",
      "title": "もしも大人が消えたら？"
@@ -1149,7 +1149,7 @@
      "timestamp": "2026-11-04T07:52:26+0000",
      "like_count": 84,
      "comments_count": 4,
-     "view_count": 9537,
+     "view_count": 9540,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfT9LbXMJNS/",
      "title": "もしも子どもが消えたら？"
@@ -1158,7 +1158,7 @@
      "timestamp": "2026-11-04T07:39:36+0000",
      "like_count": 21,
      "comments_count": 1,
-     "view_count": 4271,
+     "view_count": 4272,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfT8AZjswFJ/",
      "title": "もしも石油がなくなったら？"
@@ -1167,7 +1167,7 @@
      "timestamp": "2026-11-04T05:45:46+0000",
      "like_count": 517,
      "comments_count": 2,
-     "view_count": 48057,
+     "view_count": 48065,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfTvDOosV50/",
      "title": "もしも恋愛がなくなったら？"
