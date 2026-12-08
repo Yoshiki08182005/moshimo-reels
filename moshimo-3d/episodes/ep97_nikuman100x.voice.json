@@ -1,0 +1,208 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep97_nikuman100x_voice/hook.mp3",
+   "dur": 2.976,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.47,
+     "text": "肉まんが"
+    },
+    {
+     "t": 1.096,
+     "text": "一発で[100倍]に"
+    },
+    {
+     "t": 2.349,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "size": {
+   "file": "ep97_nikuman100x_voice/size.mp3",
+   "dur": 3.902,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "直径10センチが"
+    },
+    {
+     "t": 1.561,
+     "text": "[10メートル]。"
+    },
+    {
+     "t": 2.536,
+     "text": "ビル[3階]の高さ。"
+    }
+   ]
+  },
+  "weight": {
+   "file": "ep97_nikuman100x_voice/weight.mp3",
+   "dur": 4.504,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "重さは[100万倍]。"
+    },
+    {
+     "t": 1.386,
+     "text": "100グラムが"
+    },
+    {
+     "t": 2.598,
+     "text": "[100トン]、"
+    },
+    {
+     "t": 3.464,
+     "text": "ゾウ20頭分。"
+    }
+   ]
+  },
+  "an": {
+   "file": "ep97_nikuman100x_voice/an.mp3",
+   "dur": 4.553,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "中の肉あんだけで"
+    },
+    {
+     "t": 1.734,
+     "text": "[35トン]。"
+    },
+    {
+     "t": 2.602,
+     "text": "ハンバーグ[23万個]分。"
+    }
+   ]
+  },
+  "kcal": {
+   "file": "ep97_nikuman100x_voice/kcal.mp3",
+   "dur": 2.457,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "カロリーは"
+    },
+    {
+     "t": 0.819,
+     "text": "[11万人]の"
+    },
+    {
+     "t": 1.843,
+     "text": "1日分。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep97_nikuman100x_voice/but.mp3",
+   "dur": 1.528,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "cool": {
+   "file": "ep97_nikuman100x_voice/cool.mp3",
+   "dur": 3.706,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "真ん中が冷めるまで"
+    },
+    {
+     "t": 1.588,
+     "text": "[約100日]。"
+    },
+    {
+     "t": 2.47,
+     "text": "ずっと[アツアツ]。"
+    }
+   ]
+  },
+  "renji": {
+   "file": "ep97_nikuman100x_voice/renji.mp3",
+   "dur": 4.359,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "レンジで温めると"
+    },
+    {
+     "t": 1.937,
+     "text": "[1.9年]。"
+    },
+    {
+     "t": 2.664,
+     "text": "電気代[26万円]。"
+    }
+   ]
+  },
+  "truck": {
+   "file": "ep97_nikuman100x_voice/truck.mp3",
+   "dur": 2.088,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "運ぶのに"
+    },
+    {
+     "t": 0.557,
+     "text": "10トントラック"
+    },
+    {
+     "t": 1.67,
+     "text": "[10台]。"
+    }
+   ]
+  },
+  "eat": {
+   "file": "ep97_nikuman100x_voice/eat.mp3",
+   "dur": 2.643,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "毎日1個分"
+    },
+    {
+     "t": 0.944,
+     "text": "食べても"
+    },
+    {
+     "t": 1.699,
+     "text": "[2700年]。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep97_nikuman100x_voice/cta.mp3",
+   "dur": 2.453,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.755,
+     "text": "[巨大肉まん]、"
+    },
+    {
+     "t": 1.698,
+     "text": "食べたい？"
+    }
+   ]
+  }
+ }
+}
