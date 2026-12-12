@@ -1,0 +1,228 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep109_yukikaki10x_voice/hook.mp3",
+   "dur": 3.387,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.508,
+     "text": "雪かきの力が"
+    },
+    {
+     "t": 1.524,
+     "text": "一発で[10倍]に"
+    },
+    {
+     "t": 2.71,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "fact": {
+   "file": "ep109_yukikaki10x_voice/fact.mp3",
+   "dur": 4.01,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "スコップ1回"
+    },
+    {
+     "t": 1.266,
+     "text": "[2kg]が"
+    },
+    {
+     "t": 2.111,
+     "text": "[20kg]。"
+    },
+    {
+     "t": 2.955,
+     "text": "米袋4つ分。"
+    }
+   ]
+  },
+  "yard": {
+   "file": "ep109_yukikaki10x_voice/yard.mp3",
+   "dur": 3.81,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "家の前の雪"
+    },
+    {
+     "t": 1.27,
+     "text": "[1.2トン]。"
+    },
+    {
+     "t": 2.286,
+     "text": "30分が"
+    },
+    {
+     "t": 3.302,
+     "text": "[3分]。"
+    }
+   ]
+  },
+  "kama": {
+   "file": "ep109_yukikaki10x_voice/kama.mp3",
+   "dur": 1.973,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "かまくらの山も"
+    },
+    {
+     "t": 1.151,
+     "text": "[2分]で"
+    },
+    {
+     "t": 1.644,
+     "text": "完成。"
+    }
+   ]
+  },
+  "good": {
+   "file": "ep109_yukikaki10x_voice/good.mp3",
+   "dur": 4.599,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "いいニュース。"
+    },
+    {
+     "t": 1.353,
+     "text": "1時間で"
+    },
+    {
+     "t": 2.435,
+     "text": "[20軒]。"
+    },
+    {
+     "t": 3.247,
+     "text": "町内の[ヒーロー]。"
+    }
+   ]
+  },
+  "throw": {
+   "file": "ep109_yukikaki10x_voice/throw.mp3",
+   "dur": 3.373,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "投げれば"
+    },
+    {
+     "t": 0.899,
+     "text": "[20m]。"
+    },
+    {
+     "t": 1.574,
+     "text": "道路を"
+    },
+    {
+     "t": 2.249,
+     "text": "軽くこえる。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep109_yukikaki10x_voice/but.mp3",
+   "dur": 1.531,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "hit": {
+   "file": "ep109_yukikaki10x_voice/hit.mp3",
+   "dur": 4.24,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "雪が"
+    },
+    {
+     "t": 0.369,
+     "text": "[時速50km]で"
+    },
+    {
+     "t": 1.659,
+     "text": "向かいの家へ。"
+    },
+    {
+     "t": 2.765,
+     "text": "友だちが[雪だるま]。"
+    }
+   ]
+  },
+  "koshi": {
+   "file": "ep109_yukikaki10x_voice/koshi.mp3",
+   "dur": 4.711,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "腕は10倍、"
+    },
+    {
+     "t": 1.024,
+     "text": "[腰はふつう]。"
+    },
+    {
+     "t": 2.048,
+     "text": "20kgを60回で"
+    },
+    {
+     "t": 3.891,
+     "text": "腰が[悲鳴]。"
+    }
+   ]
+  },
+  "bad": {
+   "file": "ep109_yukikaki10x_voice/bad.mp3",
+   "dur": 3.706,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "悪いニュース。"
+    },
+    {
+     "t": 1.09,
+     "text": "町内[100軒]、"
+    },
+    {
+     "t": 2.398,
+     "text": "毎朝[4時]から。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep109_yukikaki10x_voice/cta.mp3",
+   "dur": 2.596,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.742,
+     "text": "[10倍の雪かき]、"
+    },
+    {
+     "t": 2.04,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
