@@ -1,0 +1,226 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep121_kotatsu100x_voice/hook.mp3",
+   "dur": 2.896,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.457,
+     "text": "こたつが"
+    },
+    {
+     "t": 1.067,
+     "text": "一発で[100倍]に"
+    },
+    {
+     "t": 2.287,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "size": {
+   "file": "ep121_kotatsu100x_voice/size.mp3",
+   "dur": 5.133,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "75センチの天板が"
+    },
+    {
+     "t": 2.009,
+     "text": "[75メートル]。"
+    },
+    {
+     "t": 3.125,
+     "text": "テニスコート21面分。"
+    }
+   ]
+  },
+  "height": {
+   "file": "ep121_kotatsu100x_voice/height.mp3",
+   "dur": 3.759,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "高さは[37メートル]。"
+    },
+    {
+     "t": 1.88,
+     "text": "ビル12階と同じ。"
+    }
+   ]
+  },
+  "ninzu": {
+   "file": "ep121_kotatsu100x_voice/ninzu.mp3",
+   "dur": 3.971,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "周りに座れるのは"
+    },
+    {
+     "t": 1.513,
+     "text": "[500人]。"
+    },
+    {
+     "t": 2.269,
+     "text": "学校まるごと"
+    },
+    {
+     "t": 3.404,
+     "text": "こたつ。"
+    }
+   ]
+  },
+  "naka": {
+   "file": "ep121_kotatsu100x_voice/naka.mp3",
+   "dur": 2.909,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "中の空間は"
+    },
+    {
+     "t": 1.039,
+     "text": "東京ドームの"
+    },
+    {
+     "t": 2.078,
+     "text": "[6分の1]。"
+    }
+   ]
+  },
+  "heater": {
+   "file": "ep121_kotatsu100x_voice/heater.mp3",
+   "dur": 3.855,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ヒーターは"
+    },
+    {
+     "t": 0.551,
+     "text": "[3000キロワット]。"
+    },
+    {
+     "t": 2.203,
+     "text": "ストーブ3000台分。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep121_kotatsu100x_voice/but.mp3",
+   "dur": 1.531,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "denki": {
+   "file": "ep121_kotatsu100x_voice/denki.mp3",
+   "dur": 2.575,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "電気代は"
+    },
+    {
+     "t": 0.687,
+     "text": "1時間で"
+    },
+    {
+     "t": 1.374,
+     "text": "[9万3000円]。"
+    }
+   ]
+  },
+  "atatame": {
+   "file": "ep121_kotatsu100x_voice/atatame.mp3",
+   "dur": 3.751,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "温まるまで"
+    },
+    {
+     "t": 1.042,
+     "text": "[17時間]。"
+    },
+    {
+     "t": 1.876,
+     "text": "入る前に"
+    },
+    {
+     "t": 2.709,
+     "text": "日が暮れる。"
+    }
+   ]
+  },
+  "futon": {
+   "file": "ep121_kotatsu100x_voice/futon.mp3",
+   "dur": 4.04,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "布団は[3000トン]。"
+    },
+    {
+     "t": 1.581,
+     "text": "めくるのに"
+    },
+    {
+     "t": 2.459,
+     "text": "トラック300台分。"
+    }
+   ]
+  },
+  "mikan": {
+   "file": "ep121_kotatsu100x_voice/mikan.mp3",
+   "dur": 2.469,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "みかんを取るには"
+    },
+    {
+     "t": 1.162,
+     "text": "ビル[12階]まで"
+    },
+    {
+     "t": 2.178,
+     "text": "登山。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep121_kotatsu100x_voice/cta.mp3",
+   "dur": 2.367,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.789,
+     "text": "[巨大こたつ]、"
+    },
+    {
+     "t": 1.776,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
