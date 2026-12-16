@@ -1,0 +1,220 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep119_kagamimochi100x_voice/hook.mp3",
+   "dur": 3.122,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.493,
+     "text": "鏡もちが"
+    },
+    {
+     "t": 1.15,
+     "text": "一発で[100倍]に"
+    },
+    {
+     "t": 2.465,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "size": {
+   "file": "ep119_kagamimochi100x_voice/size.mp3",
+   "dur": 3.866,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "15センチが"
+    },
+    {
+     "t": 1.105,
+     "text": "[15メートル]。"
+    },
+    {
+     "t": 2.025,
+     "text": "5階建ての"
+    },
+    {
+     "t": 2.945,
+     "text": "ビルと同じ。"
+    }
+   ]
+  },
+  "weight": {
+   "file": "ep119_kagamimochi100x_voice/weight.mp3",
+   "dur": 3.321,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もち1キロが"
+    },
+    {
+     "t": 1.049,
+     "text": "[1000トン]。"
+    },
+    {
+     "t": 2.097,
+     "text": "ゾウ200頭分。"
+    }
+   ]
+  },
+  "mikan": {
+   "file": "ep119_kagamimochi100x_voice/mikan.mp3",
+   "dur": 2.792,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "上のみかんも"
+    },
+    {
+     "t": 0.985,
+     "text": "直径6メートル、"
+    },
+    {
+     "t": 1.971,
+     "text": "[100トン]。"
+    }
+   ]
+  },
+  "kiri": {
+   "file": "ep119_kagamimochi100x_voice/kiri.mp3",
+   "dur": 3.998,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "切りもちにすると"
+    },
+    {
+     "t": 1.454,
+     "text": "[2000万個]。"
+    },
+    {
+     "t": 2.544,
+     "text": "日本の6人に"
+    },
+    {
+     "t": 3.635,
+     "text": "1個。"
+    }
+   ]
+  },
+  "kcal": {
+   "file": "ep119_kagamimochi100x_voice/kcal.mp3",
+   "dur": 2.563,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1人で食べると"
+    },
+    {
+     "t": 0.997,
+     "text": "毎日食べても"
+    },
+    {
+     "t": 1.851,
+     "text": "[3000年]。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep119_kagamimochi100x_voice/but.mp3",
+   "dur": 1.532,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.341,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "yuka": {
+   "file": "ep119_kagamimochi100x_voice/yuka.mp3",
+   "dur": 4.567,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "床にかかる重さは"
+    },
+    {
+     "t": 1.74,
+     "text": "家の基準の"
+    },
+    {
+     "t": 2.827,
+     "text": "[31倍]。"
+    },
+    {
+     "t": 3.479,
+     "text": "床がぬける。"
+    }
+   ]
+  },
+  "kabi": {
+   "file": "ep119_kagamimochi100x_voice/kabi.mp3",
+   "dur": 3.845,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "表面は[1万倍]。"
+    },
+    {
+     "t": 1.214,
+     "text": "カビ取りは"
+    },
+    {
+     "t": 2.226,
+     "text": "テニスコート"
+    },
+    {
+     "t": 3.238,
+     "text": "2面分。"
+    }
+   ]
+  },
+  "hakobu": {
+   "file": "ep119_kagamimochi100x_voice/hakobu.mp3",
+   "dur": 2.073,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "運ぶには"
+    },
+    {
+     "t": 0.518,
+     "text": "10トントラック"
+    },
+    {
+     "t": 1.554,
+     "text": "[100台]。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep119_kagamimochi100x_voice/cta.mp3",
+   "dur": 2.635,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.878,
+     "text": "[巨大鏡もち]、"
+    },
+    {
+     "t": 1.976,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
