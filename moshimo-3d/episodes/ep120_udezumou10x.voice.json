@@ -1,0 +1,236 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep120_udezumou10x_voice/hook.mp3",
+   "dur": 3.4,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.486,
+     "text": "腕ずもうの力が"
+    },
+    {
+     "t": 1.619,
+     "text": "一発で[10倍]に"
+    },
+    {
+     "t": 2.753,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "fact": {
+   "file": "ep120_udezumou10x_voice/fact.mp3",
+   "dur": 4.826,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "倒す力、"
+    },
+    {
+     "t": 0.629,
+     "text": "ふつう[20kg]。"
+    },
+    {
+     "t": 2.098,
+     "text": "それが[200kg]、"
+    },
+    {
+     "t": 3.777,
+     "text": "大人3人分。"
+    }
+   ]
+  },
+  "juunin": {
+   "file": "ep120_udezumou10x_voice/juunin.mp3",
+   "dur": 3.018,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "大人[10人]と"
+    },
+    {
+     "t": 1.006,
+     "text": "同時に勝負して、"
+    },
+    {
+     "t": 2.18,
+     "text": "やっと[互角]。"
+    }
+   ]
+  },
+  "byou": {
+   "file": "ep120_udezumou10x_voice/byou.mp3",
+   "dur": 3.635,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "決着まで"
+    },
+    {
+     "t": 0.909,
+     "text": "[0.05秒]。"
+    },
+    {
+     "t": 1.817,
+     "text": "まばたきより"
+    },
+    {
+     "t": 3.18,
+     "text": "速い。"
+    }
+   ]
+  },
+  "kome": {
+   "file": "ep120_udezumou10x_voice/kome.mp3",
+   "dur": 3.45,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "片手で"
+    },
+    {
+     "t": 0.575,
+     "text": "お米[20袋]。"
+    },
+    {
+     "t": 1.534,
+     "text": "[200kg]を"
+    },
+    {
+     "t": 2.684,
+     "text": "ひょいっ。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep120_udezumou10x_voice/but.mp3",
+   "dur": 1.528,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.339,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "hone": {
+   "file": "ep120_udezumou10x_voice/hone.mp3",
+   "dur": 5.066,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "腕をねじる力は、"
+    },
+    {
+     "t": 1.542,
+     "text": "骨の限界の"
+    },
+    {
+     "t": 2.643,
+     "text": "[約6倍]。"
+    },
+    {
+     "t": 3.304,
+     "text": "自分の骨が"
+    },
+    {
+     "t": 4.405,
+     "text": "[ポキッ]。"
+    }
+   ]
+  },
+  "shogeki": {
+   "file": "ep120_udezumou10x_voice/shogeki.mp3",
+   "dur": 5.527,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "相手の手は"
+    },
+    {
+     "t": 1.024,
+     "text": "[時速73km]で"
+    },
+    {
+     "t": 2.457,
+     "text": "机にドン。"
+    },
+    {
+     "t": 3.275,
+     "text": "[ビル7階]から"
+    },
+    {
+     "t": 4.504,
+     "text": "落ちる衝撃。"
+    }
+   ]
+  },
+  "aite": {
+   "file": "ep120_udezumou10x_voice/aite.mp3",
+   "dur": 2.272,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "だから、"
+    },
+    {
+     "t": 0.454,
+     "text": "もう[誰も]"
+    },
+    {
+     "t": 1.06,
+     "text": "勝負して"
+    },
+    {
+     "t": 1.666,
+     "text": "くれない。"
+    }
+   ]
+  },
+  "party": {
+   "file": "ep120_udezumou10x_voice/party.mp3",
+   "dur": 2.74,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "本気を出すと、"
+    },
+    {
+     "t": 1.027,
+     "text": "机も友だちも"
+    },
+    {
+     "t": 2.055,
+     "text": "[吹っ飛ぶ]。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep120_udezumou10x_voice/cta.mp3",
+   "dur": 2.584,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.795,
+     "text": "[10倍の腕力]、"
+    },
+    {
+     "t": 1.988,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
