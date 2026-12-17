@@ -1,0 +1,208 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep123_hagoita100x_voice/hook.mp3",
+   "dur": 3.35,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.437,
+     "text": "羽根つきの羽根が"
+    },
+    {
+     "t": 1.602,
+     "text": "一発で[100倍]に"
+    },
+    {
+     "t": 2.767,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "size": {
+   "file": "ep123_hagoita100x_voice/size.mp3",
+   "dur": 3.612,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "5センチの羽根が"
+    },
+    {
+     "t": 1.445,
+     "text": "[5メートル]。"
+    },
+    {
+     "t": 2.167,
+     "text": "キリンと同じ高さ。"
+    }
+   ]
+  },
+  "omosa": {
+   "file": "ep123_hagoita100x_voice/omosa.mp3",
+   "dur": 3.015,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "重さは[2トン]。"
+    },
+    {
+     "t": 1.391,
+     "text": "軽自動車2台分。"
+    }
+   ]
+  },
+  "hayasa": {
+   "file": "ep123_hagoita100x_voice/hayasa.mp3",
+   "dur": 2.837,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "落ちる速さは"
+    },
+    {
+     "t": 1.064,
+     "text": "最高で"
+    },
+    {
+     "t": 1.596,
+     "text": "時速[250キロ]。"
+    }
+   ]
+  },
+  "denki": {
+   "file": "ep123_hagoita100x_voice/denki.mp3",
+   "dur": 3.175,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1回落ちる力で"
+    },
+    {
+     "t": 1.235,
+     "text": "スマホ[90回]"
+    },
+    {
+     "t": 2.293,
+     "text": "充電できる。"
+    }
+   ]
+  },
+  "kasa": {
+   "file": "ep123_hagoita100x_voice/kasa.mp3",
+   "dur": 2.081,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "羽の下で"
+    },
+    {
+     "t": 0.757,
+     "text": "[12人]が"
+    },
+    {
+     "t": 1.513,
+     "text": "雨宿り。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep123_hagoita100x_voice/but.mp3",
+   "dur": 1.53,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "uke": {
+   "file": "ep123_hagoita100x_voice/uke.mp3",
+   "dur": 4.664,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "打ち返すには"
+    },
+    {
+     "t": 1.333,
+     "text": "[140トン]の力。"
+    },
+    {
+     "t": 2.887,
+     "text": "大人2400人分。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep123_hagoita100x_voice/goodbad.mp3",
+   "dur": 4.43,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "玉は1メートルで"
+    },
+    {
+     "t": 1.292,
+     "text": "空振りゼロ。"
+    },
+    {
+     "t": 2.215,
+     "text": "でも羽子板は"
+    },
+    {
+     "t": 3.323,
+     "text": "[一発で折れる]。"
+    }
+   ]
+  },
+  "sumi": {
+   "file": "ep123_hagoita100x_voice/sumi.mp3",
+   "dur": 3.434,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "だから"
+    },
+    {
+     "t": 0.572,
+     "text": "[100戦100敗]。"
+    },
+    {
+     "t": 2.099,
+     "text": "顔は墨で"
+    },
+    {
+     "t": 2.862,
+     "text": "真っ黒。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep123_hagoita100x_voice/cta.mp3",
+   "dur": 2.74,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.685,
+     "text": "[巨大羽根]で"
+    },
+    {
+     "t": 1.541,
+     "text": "羽根つき、したい？"
+    }
+   ]
+  }
+ }
+}
