@@ -1,0 +1,264 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep130_hatsunetsu10x_voice/hook.mp3",
+   "dur": 3.393,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.536,
+     "text": "体の発熱が"
+    },
+    {
+     "t": 1.429,
+     "text": "一発で[10倍]に"
+    },
+    {
+     "t": 2.679,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "fact": {
+   "file": "ep130_hatsunetsu10x_voice/fact.mp3",
+   "dur": 3.886,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "体の熱、"
+    },
+    {
+     "t": 0.53,
+     "text": "ふつう[100ワット]。"
+    },
+    {
+     "t": 2.119,
+     "text": "それが"
+    },
+    {
+     "t": 2.649,
+     "text": "[1000ワット]。"
+    }
+   ]
+  },
+  "kettle": {
+   "file": "ep130_hatsunetsu10x_voice/kettle.mp3",
+   "dur": 2.908,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "やかんを"
+    },
+    {
+     "t": 0.684,
+     "text": "頭にのせて、"
+    },
+    {
+     "t": 1.54,
+     "text": "[3分]で"
+    },
+    {
+     "t": 2.053,
+     "text": "お湯がわく。"
+    }
+   ]
+  },
+  "kotatsu": {
+   "file": "ep130_hatsunetsu10x_voice/kotatsu.mp3",
+   "dur": 3.267,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "こたつ"
+    },
+    {
+     "t": 0.7,
+     "text": "[1.7台]ぶん。"
+    },
+    {
+     "t": 1.867,
+     "text": "あなたが"
+    },
+    {
+     "t": 2.8,
+     "text": "[暖房]。"
+    }
+   ]
+  },
+  "snow": {
+   "file": "ep130_hatsunetsu10x_voice/snow.mp3",
+   "dur": 2.501,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "雪だるまを"
+    },
+    {
+     "t": 0.782,
+     "text": "抱っこで、"
+    },
+    {
+     "t": 1.407,
+     "text": "[1時間]で"
+    },
+    {
+     "t": 2.032,
+     "text": "消える。"
+    }
+   ]
+  },
+  "denki": {
+   "file": "ep130_hatsunetsu10x_voice/denki.mp3",
+   "dur": 4.571,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "電気代なら"
+    },
+    {
+     "t": 1.203,
+     "text": "[1日744円]ぶん。"
+    },
+    {
+     "t": 3.127,
+     "text": "月[2万円]超え。"
+    }
+   ]
+  },
+  "furo": {
+   "file": "ep130_hatsunetsu10x_voice/furo.mp3",
+   "dur": 2.642,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "[100倍]なら、"
+    },
+    {
+     "t": 0.991,
+     "text": "お風呂が"
+    },
+    {
+     "t": 1.651,
+     "text": "[35分]でわく。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep130_hatsunetsu10x_voice/but.mp3",
+   "dur": 1.53,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "gohan": {
+   "file": "ep130_hatsunetsu10x_voice/gohan.mp3",
+   "dur": 3.607,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1日"
+    },
+    {
+     "t": 0.515,
+     "text": "[2万キロカロリー]。"
+    },
+    {
+     "t": 2.319,
+     "text": "ご飯"
+    },
+    {
+     "t": 2.834,
+     "text": "[88杯]。"
+    }
+   ]
+  },
+  "taion": {
+   "file": "ep130_hatsunetsu10x_voice/taion.mp3",
+   "dur": 2.906,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "冷やさないと、"
+    },
+    {
+     "t": 1.162,
+     "text": "[20分]で"
+    },
+    {
+     "t": 1.937,
+     "text": "体温[42度]。"
+    }
+   ]
+  },
+  "good": {
+   "file": "ep130_hatsunetsu10x_voice/good.mp3",
+   "dur": 1.804,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "いいニュース、"
+    },
+    {
+     "t": 0.82,
+     "text": "[カイロ]"
+    },
+    {
+     "t": 1.312,
+     "text": "いらず。"
+    }
+   ]
+  },
+  "bad": {
+   "file": "ep130_hatsunetsu10x_voice/bad.mp3",
+   "dur": 2.829,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "悪いニュース、"
+    },
+    {
+     "t": 0.832,
+     "text": "アイスが"
+    },
+    {
+     "t": 1.497,
+     "text": "[30秒]で"
+    },
+    {
+     "t": 2.163,
+     "text": "ドロドロ。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep130_hatsunetsu10x_voice/cta.mp3",
+   "dur": 2.571,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.791,
+     "text": "[10倍の発熱]、"
+    },
+    {
+     "t": 1.977,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
