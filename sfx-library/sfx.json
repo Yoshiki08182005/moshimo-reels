@@ -408,6 +408,14 @@
    "src": "https://soundeffect-lab.info/sound/battle/ (magic-electron1.mp3)",
    "license": "効果音ラボ: 商用OK・クレジット不要・素材ファイルの再配布は禁止",
    "url": "https://soundeffect-lab.info/sound/battle/mp3/magic-electron1.mp3"
+  },
+  "temple_bell": {
+   "file": "files/temple_bell.mp3",
+   "desc": "お寺の鐘（ゴーン）",
+   "dur": 2.82,
+   "src": "https://soundeffect-lab.info/sound/anime/ (temple-bell1.mp3)",
+   "license": "効果音ラボ: 商用OK・クレジット不要・素材ファイルの再配布は禁止",
+   "url": "https://soundeffect-lab.info/sound/anime/mp3/temple-bell1.mp3"
   }
  }
 }
