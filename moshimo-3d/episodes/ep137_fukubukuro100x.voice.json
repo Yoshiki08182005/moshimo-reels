@@ -1,0 +1,224 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep137_fukubukuro100x_voice/hook.mp3",
+   "dur": 3.089,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.515,
+     "text": "福袋が"
+    },
+    {
+     "t": 1.03,
+     "text": "一発で"
+    },
+    {
+     "t": 1.545,
+     "text": "[100倍]になったら？"
+    }
+   ]
+  },
+  "first": {
+   "file": "ep137_fukubukuro100x_voice/first.mp3",
+   "dur": 3.375,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ふつうは"
+    },
+    {
+     "t": 0.844,
+     "text": "高さ[50センチ]。"
+    },
+    {
+     "t": 2.32,
+     "text": "中身[3キロ]。"
+    }
+   ]
+  },
+  "len": {
+   "file": "ep137_fukubukuro100x_voice/len.mp3",
+   "dur": 3.991,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "100倍で"
+    },
+    {
+     "t": 0.998,
+     "text": "高さ[50メートル]。"
+    },
+    {
+     "t": 2.395,
+     "text": "ビル[16階]と"
+    },
+    {
+     "t": 3.592,
+     "text": "同じ。"
+    }
+   ]
+  },
+  "mass": {
+   "file": "ep137_fukubukuro100x_voice/mass.mp3",
+   "dur": 2.21,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "中身は"
+    },
+    {
+     "t": 0.442,
+     "text": "[100万倍]の"
+    },
+    {
+     "t": 1.326,
+     "text": "[3000トン]。"
+    }
+   ]
+  },
+  "yen": {
+   "file": "ep137_fukubukuro100x_voice/yen.mp3",
+   "dur": 4.116,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1万円の福袋"
+    },
+    {
+     "t": 1.176,
+     "text": "[100万個]ぶん。"
+    },
+    {
+     "t": 2.548,
+     "text": "なんと"
+    },
+    {
+     "t": 3.136,
+     "text": "[100億円]。"
+    }
+   ]
+  },
+  "food": {
+   "file": "ep137_fukubukuro100x_voice/food.mp3",
+   "dur": 3.381,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "6割が食べ物なら"
+    },
+    {
+     "t": 1.352,
+     "text": "家族4人で"
+    },
+    {
+     "t": 2.197,
+     "text": "[1600年]ぶん。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep137_fukubukuro100x_voice/but.mp3",
+   "dur": 1.53,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "carry": {
+   "file": "ep137_fukubukuro100x_voice/carry.mp3",
+   "dur": 2.513,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "持って帰るのに"
+    },
+    {
+     "t": 0.926,
+     "text": "10トントラック"
+    },
+    {
+     "t": 1.984,
+     "text": "[300台]。"
+    }
+   ]
+  },
+  "open": {
+   "file": "ep137_fukubukuro100x_voice/open.mp3",
+   "dur": 2.886,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1個30秒で"
+    },
+    {
+     "t": 1.019,
+     "text": "開けても"
+    },
+    {
+     "t": 1.698,
+     "text": "全部で[ほぼ1年]。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep137_fukubukuro100x_voice/goodbad.mp3",
+   "dur": 5.708,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "いいニュース、"
+    },
+    {
+     "t": 0.951,
+     "text": "おやつは"
+    },
+    {
+     "t": 1.712,
+     "text": "[一生]安心。"
+    },
+    {
+     "t": 2.473,
+     "text": "悪いニュース、"
+    },
+    {
+     "t": 3.425,
+     "text": "家[100軒]に"
+    },
+    {
+     "t": 4.566,
+     "text": "入りきらない。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep137_fukubukuro100x_voice/cta.mp3",
+   "dur": 2.517,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.915,
+     "text": "[巨大福袋]、"
+    },
+    {
+     "t": 1.831,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
