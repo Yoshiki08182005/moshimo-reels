@@ -1,0 +1,204 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep139_samusa10x_voice/hook.mp3",
+   "dur": 3.396,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.485,
+     "text": "寒さへの強さが"
+    },
+    {
+     "t": 1.617,
+     "text": "一発で[10倍]に"
+    },
+    {
+     "t": 2.749,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "first": {
+   "file": "ep139_samusa10x_voice/first.mp3",
+   "dur": 2.586,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "体の熱が"
+    },
+    {
+     "t": 0.608,
+     "text": "[10分の1]しか"
+    },
+    {
+     "t": 1.673,
+     "text": "逃げなくなる。"
+    }
+   ]
+  },
+  "tokyo": {
+   "file": "ep139_samusa10x_voice/tokyo.mp3",
+   "dur": 4.036,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "真冬の東京、"
+    },
+    {
+     "t": 1.345,
+     "text": "[5.4度]。"
+    },
+    {
+     "t": 2.152,
+     "text": "半袖で[ポカポカ]。"
+    }
+   ]
+  },
+  "futon": {
+   "file": "ep139_samusa10x_voice/futon.mp3",
+   "dur": 4.031,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "布団から出るまで"
+    },
+    {
+     "t": 1.612,
+     "text": "ふつう[13分]。"
+    },
+    {
+     "t": 2.822,
+     "text": "あなたは[0秒]。"
+    }
+   ]
+  },
+  "nankyoku": {
+   "file": "ep139_samusa10x_voice/nankyoku.mp3",
+   "dur": 4.859,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "南極、昭和基地の"
+    },
+    {
+     "t": 1.546,
+     "text": "最低[マイナス45度]。"
+    },
+    {
+     "t": 3.534,
+     "text": "それでも平気。"
+    }
+   ]
+  },
+  "best": {
+   "file": "ep139_samusa10x_voice/best.mp3",
+   "dur": 4.546,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "いちばん快適なのは"
+    },
+    {
+     "t": 1.705,
+     "text": "[マイナス53度]。"
+    },
+    {
+     "t": 3.031,
+     "text": "友だちは[カチコチ]。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep139_samusa10x_voice/but.mp3",
+   "dur": 1.528,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.339,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "natsu": {
+   "file": "ep139_samusa10x_voice/natsu.mp3",
+   "dur": 4.589,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "夏の[30度]。"
+    },
+    {
+     "t": 0.956,
+     "text": "じっとしてても"
+    },
+    {
+     "t": 2.295,
+     "text": "[40分]で体温が1度上がる。"
+    }
+   ]
+  },
+  "undo": {
+   "file": "ep139_samusa10x_voice/undo.mp3",
+   "dur": 2.095,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "走ったら、"
+    },
+    {
+     "t": 0.698,
+     "text": "[10分]で"
+    },
+    {
+     "t": 1.397,
+     "text": "もう1度。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep139_samusa10x_voice/goodbad.mp3",
+   "dur": 3.953,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "暖房代は[ゼロ]。"
+    },
+    {
+     "t": 1.317,
+     "text": "でも家族と"
+    },
+    {
+     "t": 2.415,
+     "text": "[75度]の温度差。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep139_samusa10x_voice/cta.mp3",
+   "dur": 2.752,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.847,
+     "text": "[寒さに強い体]、"
+    },
+    {
+     "t": 2.117,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
