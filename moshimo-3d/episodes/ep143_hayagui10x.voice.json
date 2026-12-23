@@ -1,0 +1,234 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep143_hayagui10x_voice/hook.mp3",
+   "dur": 3.185,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.478,
+     "text": "食べる速さが"
+    },
+    {
+     "t": 1.433,
+     "text": "一発で"
+    },
+    {
+     "t": 1.911,
+     "text": "[10倍]になったら？"
+    }
+   ]
+  },
+  "cake": {
+   "file": "ep143_hayagui10x_voice/cake.mp3",
+   "dur": 4.02,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ケーキ1切れ、"
+    },
+    {
+     "t": 1.117,
+     "text": "ふつうは[5分]。"
+    },
+    {
+     "t": 2.457,
+     "text": "あなたは[30秒]。"
+    }
+   ]
+  },
+  "chicken": {
+   "file": "ep143_hayagui10x_voice/chicken.mp3",
+   "dur": 2.288,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "チキン1本も"
+    },
+    {
+     "t": 1.056,
+     "text": "[18秒]で"
+    },
+    {
+     "t": 1.76,
+     "text": "骨だけ。"
+    }
+   ]
+  },
+  "whole": {
+   "file": "ep143_hayagui10x_voice/whole.mp3",
+   "dur": 1.919,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ホールケーキ"
+    },
+    {
+     "t": 0.64,
+     "text": "まるごとでも"
+    },
+    {
+     "t": 1.599,
+     "text": "[4分]。"
+    }
+   ]
+  },
+  "lunch": {
+   "file": "ep143_hayagui10x_voice/lunch.mp3",
+   "dur": 4.459,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "昼休みの食事は"
+    },
+    {
+     "t": 1.486,
+     "text": "[1分半]。"
+    },
+    {
+     "t": 2.123,
+     "text": "自由時間が"
+    },
+    {
+     "t": 3.185,
+     "text": "[13分]ふえる。"
+    }
+   ]
+  },
+  "year": {
+   "file": "ep143_hayagui10x_voice/year.mp3",
+   "dur": 3.959,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1日3食で"
+    },
+    {
+     "t": 1.165,
+     "text": "[40分]うく。"
+    },
+    {
+     "t": 2.329,
+     "text": "1年で"
+    },
+    {
+     "t": 3.028,
+     "text": "[10日分]。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep143_hayagui10x_voice/but.mp3",
+   "dur": 1.529,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "full": {
+   "file": "ep143_hayagui10x_voice/full.mp3",
+   "dur": 2.715,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "満腹のサインは"
+    },
+    {
+     "t": 1.188,
+     "text": "食べ始めて"
+    },
+    {
+     "t": 2.036,
+     "text": "[15分]後。"
+    }
+   ]
+  },
+  "ten": {
+   "file": "ep143_hayagui10x_voice/ten.mp3",
+   "dur": 3.284,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それまでに"
+    },
+    {
+     "t": 1.026,
+     "text": "[10食分]。"
+    },
+    {
+     "t": 1.847,
+     "text": "[3日分]の"
+    },
+    {
+     "t": 2.668,
+     "text": "カロリー。"
+    }
+   ]
+  },
+  "taste": {
+   "file": "ep143_hayagui10x_voice/taste.mp3",
+   "dur": 2.553,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ケーキの味も"
+    },
+    {
+     "t": 0.798,
+     "text": "たった[30秒]で"
+    },
+    {
+     "t": 1.914,
+     "text": "おしまい。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep143_hayagui10x_voice/goodbad.mp3",
+   "dur": 2.96,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "先に食べ終わって"
+    },
+    {
+     "t": 1.316,
+     "text": "家族を[13分]"
+    },
+    {
+     "t": 2.303,
+     "text": "待つだけ。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep143_hayagui10x_voice/cta.mp3",
+   "dur": 2.109,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.649,
+     "text": "[10倍速]で"
+    },
+    {
+     "t": 1.46,
+     "text": "食べたい？"
+    }
+   ]
+  }
+ }
+}
