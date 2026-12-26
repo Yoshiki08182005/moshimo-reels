@@ -1,0 +1,228 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep150_yawaraka10x_voice/hook.mp3",
+   "dur": 3.512,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.479,
+     "text": "体のやわらかさが"
+    },
+    {
+     "t": 1.756,
+     "text": "一発で[10倍]に"
+    },
+    {
+     "t": 2.874,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "rule": {
+   "file": "ep150_yawaraka10x_voice/rule.mp3",
+   "dur": 2.459,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "関節の曲がる角度が、"
+    },
+    {
+     "t": 1.475,
+     "text": "ぜんぶ[10倍]。"
+    }
+   ]
+  },
+  "neck": {
+   "file": "ep150_yawaraka10x_voice/neck.mp3",
+   "dur": 3.453,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "首は60度が"
+    },
+    {
+     "t": 1.295,
+     "text": "[600度]。"
+    },
+    {
+     "t": 2.158,
+     "text": "1周半まわる。"
+    }
+   ]
+  },
+  "ushiro": {
+   "file": "ep150_yawaraka10x_voice/ushiro.mp3",
+   "dur": 3.591,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "振り向かずに"
+    },
+    {
+     "t": 1.077,
+     "text": "[真後ろ]が見える。"
+    },
+    {
+     "t": 2.334,
+     "text": "かくれんぼ最強。"
+    }
+   ]
+  },
+  "zenkutsu": {
+   "file": "ep150_yawaraka10x_voice/zenkutsu.mp3",
+   "dur": 4.329,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "前屈は90度が"
+    },
+    {
+     "t": 1.515,
+     "text": "[900度]。"
+    },
+    {
+     "t": 2.381,
+     "text": "床にぺたん、"
+    },
+    {
+     "t": 3.463,
+     "text": "まだ余る。"
+    }
+   ]
+  },
+  "kata": {
+   "file": "ep150_yawaraka10x_voice/kata.mp3",
+   "dur": 3.872,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "肩は[5回転]。"
+    },
+    {
+     "t": 1.139,
+     "text": "背中のかゆい所に"
+    },
+    {
+     "t": 2.961,
+     "text": "全部届く。"
+    }
+   ]
+  },
+  "kutsushita": {
+   "file": "ep150_yawaraka10x_voice/kutsushita.mp3",
+   "dur": 1.828,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "靴下は"
+    },
+    {
+     "t": 0.548,
+     "text": "立ったまま[1秒]。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep150_yawaraka10x_voice/but.mp3",
+   "dur": 1.531,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "dakkyu": {
+   "file": "ep150_yawaraka10x_voice/dakkyu.mp3",
+   "dur": 2.402,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "関節がゆるいと、"
+    },
+    {
+     "t": 1.293,
+     "text": "[脱臼]しやすい。"
+    }
+   ]
+  },
+  "tatsu": {
+   "file": "ep150_yawaraka10x_voice/tatsu.mp3",
+   "dur": 3.828,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "体を支えるのは筋肉だけ。"
+    },
+    {
+     "t": 2.216,
+     "text": "立つだけで[筋トレ]。"
+    }
+   ]
+  },
+  "negaeri": {
+   "file": "ep150_yawaraka10x_voice/negaeri.mp3",
+   "dur": 4.907,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "寝返り[20回]で、"
+    },
+    {
+     "t": 1.493,
+     "text": "朝は体が結び目に。"
+    },
+    {
+     "t": 3.2,
+     "text": "ほどくのに[10分]。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep150_yawaraka10x_voice/goodbad.mp3",
+   "dur": 3.851,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "前屈テストは1位。"
+    },
+    {
+     "t": 1.621,
+     "text": "でも満員電車で"
+    },
+    {
+     "t": 3.04,
+     "text": "[三つ折り]。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep150_yawaraka10x_voice/cta.mp3",
+   "dur": 2.33,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.717,
+     "text": "[やわらかい体]、"
+    },
+    {
+     "t": 1.792,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
