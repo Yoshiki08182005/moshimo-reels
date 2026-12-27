@@ -1419,7 +1419,8 @@
     "こする速さが扇風機・ドリルなみ",
     "手が摩擦で熱くなる・水が飛び散る"
    ],
-   "arm": "A"
+   "arm": "A",
+   "used": "ep154_tearai2x"
   },
   {
    "slug": "otoshidama_akeru2x",
