@@ -1,0 +1,238 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep159_teatatame10x_voice/hook.mp3",
+   "dur": 3.275,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.447,
+     "text": "手のあたたかさが"
+    },
+    {
+     "t": 1.638,
+     "text": "一発で[10倍]に"
+    },
+    {
+     "t": 2.68,
+     "text": "なったら？"
+    }
+   ]
+  },
+  "first": {
+   "file": "ep159_teatatame10x_voice/first.mp3",
+   "dur": 2.768,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ふつう、"
+    },
+    {
+     "t": 0.488,
+     "text": "両手から出る熱は"
+    },
+    {
+     "t": 1.791,
+     "text": "[約10ワット]。"
+    }
+   ]
+  },
+  "kairo": {
+   "file": "ep159_teatatame10x_voice/kairo.mp3",
+   "dur": 3.198,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "10倍で"
+    },
+    {
+     "t": 0.752,
+     "text": "[100ワット]。"
+    },
+    {
+     "t": 1.881,
+     "text": "カイロ[20個]分。"
+    }
+   ]
+  },
+  "st100": {
+   "file": "ep159_teatatame10x_voice/st100.mp3",
+   "dur": 3.717,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "100倍なら"
+    },
+    {
+     "t": 1.062,
+     "text": "[1000ワット]。"
+    },
+    {
+     "t": 2.301,
+     "text": "電気ストーブ"
+    },
+    {
+     "t": 3.186,
+     "text": "1台分。"
+    }
+   ]
+  },
+  "onigiri": {
+   "file": "ep159_teatatame10x_voice/onigiri.mp3",
+   "dur": 2.78,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "冷えたおにぎりが、"
+    },
+    {
+     "t": 1.171,
+     "text": "たった[10秒]で"
+    },
+    {
+     "t": 2.195,
+     "text": "ホカホカ。"
+    }
+   ]
+  },
+  "yakan": {
+   "file": "ep159_teatatame10x_voice/yakan.mp3",
+   "dur": 3.226,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1000倍なら、"
+    },
+    {
+     "t": 1.255,
+     "text": "手で、お湯が"
+    },
+    {
+     "t": 2.151,
+     "text": "[36秒]で沸く。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep159_teatatame10x_voice/but.mp3",
+   "dur": 1.528,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "akushu": {
+   "file": "ep159_teatatame10x_voice/akushu.mp3",
+   "dur": 1.838,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "握手したら、"
+    },
+    {
+     "t": 0.835,
+     "text": "相手が"
+    },
+    {
+     "t": 1.336,
+     "text": "[アチッ]。"
+    }
+   ]
+  },
+  "ice": {
+   "file": "ep159_teatatame10x_voice/ice.mp3",
+   "dur": 2.195,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "アイスは、"
+    },
+    {
+     "t": 0.675,
+     "text": "持って[3秒]で"
+    },
+    {
+     "t": 1.689,
+     "text": "ジュース。"
+    }
+   ]
+  },
+  "natsu": {
+   "file": "ep159_teatatame10x_voice/natsu.mp3",
+   "dur": 2.745,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "夏は、"
+    },
+    {
+     "t": 0.343,
+     "text": "エアコンの冷房が"
+    },
+    {
+     "t": 1.716,
+     "text": "[半分]消される。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep159_teatatame10x_voice/goodbad.mp3",
+   "dur": 4.989,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "冬の暖房は"
+    },
+    {
+     "t": 0.924,
+     "text": "[いらない]。"
+    },
+    {
+     "t": 1.663,
+     "text": "でも1日"
+    },
+    {
+     "t": 2.402,
+     "text": "[ご飯87杯]"
+    },
+    {
+     "t": 3.326,
+     "text": "食べないと"
+    },
+    {
+     "t": 4.25,
+     "text": "もたない。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep159_teatatame10x_voice/cta.mp3",
+   "dur": 2.279,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.701,
+     "text": "[あったかい手]、"
+    },
+    {
+     "t": 1.753,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
