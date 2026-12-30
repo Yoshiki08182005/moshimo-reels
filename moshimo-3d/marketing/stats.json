@@ -1,26 +1,43 @@
 {
- "fetched_at": "2026-12-30T02:23+00:00",
+ "fetched_at": "2026-12-30T10:28+00:00",
  "account": {
   "id": "17841440951283782",
   "biography": "＼「もしも」を3Dで本気で試算／\n🎬 もしも〇〇だったら？を毎日投稿\n📊 数字は試算と実データ（出典はキャプション）\n💬 見たい「もしも」はコメントへ",
   "followers_count": 32,
   "follows_count": 0,
-  "media_count": 159,
+  "media_count": 160,
   "name": "もしもシミュレーション｜もしも〇〇だったら？",
   "username": "moshimo.simulation"
  },
  "posts": [
   {
+   "id": "18036664964688311",
+   "posted": "2026-12-30T02:50:05+0000",
+   "hours": 7.6,
+   "url": "https://www.instagram.com/reel/Dhjni6Uhjd2/",
+   "type": "REELS",
+   "title": "もしもしめ縄が一発で100倍の大きさになったら？",
+   "likes": 0,
+   "comments": 0,
+   "views": 133,
+   "reach": 123,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 8246,
+   "ig_reels_video_view_total_time": 1014353
+  },
+  {
    "id": "18142305910646969",
    "posted": "2026-12-29T19:09:45+0000",
-   "hours": 7.2,
+   "hours": 15.3,
    "url": "https://www.instagram.com/reel/Dhiy2nehEB9/",
    "type": "REELS",
    "title": "もしも歩幅が一発で10倍になったら？",
    "likes": 0,
    "comments": 0,
    "views": 139,
-   "reach": 125,
+   "reach": 126,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
@@ -30,24 +47,24 @@
   {
    "id": "18049397834841676",
    "posted": "2026-12-29T11:21:51+0000",
-   "hours": 15.0,
+   "hours": 23.1,
    "url": "https://www.instagram.com/reel/Dhh9RSlB34e/",
    "type": "REELS",
    "title": "もしも鏡餅が一発で100倍の大きさになったら？",
    "likes": 1,
    "comments": 0,
-   "views": 123,
-   "reach": 111,
+   "views": 125,
+   "reach": 112,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 8371,
-   "ig_reels_video_view_total_time": 937642
+   "ig_reels_avg_watch_time": 8455,
+   "ig_reels_video_view_total_time": 955516
   },
   {
    "id": "18260118874309506",
    "posted": "2026-12-29T04:33:52+0000",
-   "hours": 21.8,
+   "hours": 29.9,
    "url": "https://www.instagram.com/reel/DhhOoPBMbdA/",
    "type": "REELS",
    "title": "もしも手のあたたかさが一発で10倍になったら？",
@@ -64,14 +81,14 @@
   {
    "id": "18081494168471010",
    "posted": "2026-12-28T22:06:43+0000",
-   "hours": 28.3,
+   "hours": 36.4,
    "url": "https://www.instagram.com/reel/DhgiTi7BOet/",
    "type": "REELS",
    "title": "もしも除夜の鐘をつくたび、2倍強くなったら？",
    "likes": 0,
    "comments": 0,
    "views": 130,
-   "reach": 118,
+   "reach": 119,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
@@ -81,7 +98,7 @@
   {
    "id": "17883874305564939",
    "posted": "2026-12-28T11:28:36+0000",
-   "hours": 38.9,
+   "hours": 47.0,
    "url": "https://www.instagram.com/reel/DhfZS9Khzhx/",
    "type": "REELS",
    "title": "もしも雑巾がけが一発で10倍速くなったら？",
@@ -98,7 +115,7 @@
   {
    "id": "17885104269651541",
    "posted": "2026-12-28T02:14:14+0000",
-   "hours": 48.2,
+   "hours": 56.2,
    "url": "https://www.instagram.com/reel/DheZ2VvoPN6/",
    "type": "REELS",
    "title": "もしもお餅を1個食べるたび、次が2倍になったら？",
@@ -115,41 +132,41 @@
   {
    "id": "18108818795027107",
    "posted": "2026-12-27T17:52:55+0000",
-   "hours": 56.5,
+   "hours": 64.6,
    "url": "https://www.instagram.com/reel/DhdgexahF30/",
    "type": "REELS",
    "title": "もしも凧（たこ）が一発で100倍の大きさになったら？",
    "likes": 0,
    "comments": 0,
-   "views": 132,
-   "reach": 116,
+   "views": 135,
+   "reach": 117,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6938,
-   "ig_reels_video_view_total_time": 797943
+   "ig_reels_avg_watch_time": 6898,
+   "ig_reels_video_view_total_time": 800216
   },
   {
    "id": "18001649226077588",
    "posted": "2026-12-27T10:47:52+0000",
-   "hours": 63.6,
+   "hours": 71.7,
    "url": "https://www.instagram.com/reel/Dhcv1UIoHGg/",
    "type": "REELS",
    "title": "もしも手をこするたび2倍速くなったら？",
    "likes": 0,
    "comments": 0,
-   "views": 151,
+   "views": 153,
    "reach": 126,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 15954,
-   "ig_reels_video_view_total_time": 1962421
+   "ig_reels_avg_watch_time": 15940,
+   "ig_reels_video_view_total_time": 1976584
   },
   {
    "id": "17882955963650984",
    "posted": "2026-12-27T01:31:52+0000",
-   "hours": 72.9,
+   "hours": 80.9,
    "url": "https://www.instagram.com/reel/DhbwNhOJ8RV/",
    "type": "REELS",
    "title": "もしも門松が一発で100倍の大きさになったら？",
@@ -166,7 +183,7 @@
   {
    "id": "18355189069255197",
    "posted": "2026-12-26T17:18:17+0000",
-   "hours": 81.1,
+   "hours": 89.2,
    "url": "https://www.instagram.com/reel/Dha3uNPNg0A/",
    "type": "REELS",
    "title": "もしもバランス感覚が一発で10倍になったら？",
@@ -183,7 +200,7 @@
   {
    "id": "18139570759890084",
    "posted": "2026-12-26T10:03:50+0000",
-   "hours": 88.3,
+   "hours": 96.4,
    "url": "https://www.instagram.com/reel/DhaGAW9goMq/",
    "type": "REELS",
    "title": "もしも伊達巻が一発で100倍になったら？",
@@ -200,7 +217,7 @@
   {
    "id": "18218717269366678",
    "posted": "2026-12-26T02:24:47+0000",
-   "hours": 96.0,
+   "hours": 104.1,
    "url": "https://www.instagram.com/reel/DhZRc-vqak8/",
    "type": "REELS",
    "title": "もしも体のやわらかさが一発で10倍になったら？",
@@ -217,7 +234,7 @@
   {
    "id": "17997990612026187",
    "posted": "2026-12-25T18:13:27+0000",
-   "hours": 104.2,
+   "hours": 112.2,
    "url": "https://www.instagram.com/reel/DhYZPF-spV_/",
    "type": "REELS",
    "title": "もしもいちごが ひと粒ごとに2倍になったら？",
@@ -234,7 +251,7 @@
   {
    "id": "17950533822377806",
    "posted": "2026-12-25T10:26:53+0000",
-   "hours": 112.0,
+   "hours": 120.0,
    "url": "https://www.instagram.com/reel/DhXj2WBhkez/",
    "type": "REELS",
    "title": "もしも声の届く距離が一発で10倍になったら？",
@@ -251,7 +268,7 @@
   {
    "id": "18126734129326751",
    "posted": "2026-12-25T02:47:26+0000",
-   "hours": 119.6,
+   "hours": 127.7,
    "url": "https://www.instagram.com/reel/DhWvNhvqihc/",
    "type": "REELS",
    "title": "もしも背伸びするたび身長が2倍になったら？",
@@ -268,24 +285,24 @@
   {
    "id": "18071222063789400",
    "posted": "2026-12-24T18:03:22+0000",
-   "hours": 128.3,
+   "hours": 136.4,
    "url": "https://www.instagram.com/reel/DhVzSV4i0aX/",
    "type": "REELS",
    "title": "もしも年越しそばが一発で100倍になったら？",
    "likes": 0,
    "comments": 0,
-   "views": 139,
-   "reach": 129,
+   "views": 142,
+   "reach": 130,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 7696,
-   "ig_reels_video_view_total_time": 977513
+   "ig_reels_avg_watch_time": 7667,
+   "ig_reels_video_view_total_time": 981424
   },
   {
    "id": "18451192393176912",
    "posted": "2026-12-24T10:20:16+0000",
-   "hours": 136.1,
+   "hours": 144.1,
    "url": "https://www.instagram.com/reel/DhU-S1JNw49/",
    "type": "REELS",
    "title": "もしもみかんを1回ごとに2倍食べられたら？",
@@ -302,7 +319,7 @@
   {
    "id": "18025224077738769",
    "posted": "2026-12-24T02:55:39+0000",
-   "hours": 143.5,
+   "hours": 151.5,
    "url": "https://www.instagram.com/reel/DhULaXKtge1/",
    "type": "REELS",
    "title": "もしもイブのチキンが一発で100倍になったら？",
@@ -319,7 +336,7 @@
   {
    "id": "18126935276515940",
    "posted": "2026-12-23T18:09:11+0000",
-   "hours": 152.2,
+   "hours": 160.3,
    "url": "https://www.instagram.com/reel/DhTPJ2JBo_C/",
    "type": "REELS",
    "title": "もしも食べる速さが一発で10倍になったら？",
@@ -336,7 +353,7 @@
   {
    "id": "17975321556210435",
    "posted": "2026-12-23T10:06:23+0000",
-   "hours": 160.3,
+   "hours": 168.4,
    "url": "https://www.instagram.com/reel/DhSX6hGTJE4/",
    "type": "REELS",
    "title": "もしもおせちの重箱が一発で100倍になったら？",
@@ -353,7 +370,7 @@
   {
    "id": "18143170054728741",
    "posted": "2026-12-23T02:49:59+0000",
-   "hours": 167.6,
+   "hours": 175.6,
    "url": "https://www.instagram.com/reel/DhRl975BJf8/",
    "type": "REELS",
    "title": "もしも記憶力が一発で10倍になったら？",
@@ -370,7 +387,7 @@
   {
    "id": "18111549539209864",
    "posted": "2026-12-22T18:44:06+0000",
-   "hours": 175.7,
+   "hours": 183.7,
    "url": "https://www.instagram.com/reel/DhQuU4AqQ3-/",
    "type": "REELS",
    "title": "もしも歯みがきが1秒ごとに2倍速くなったら？",
@@ -387,7 +404,7 @@
   {
    "id": "18140389921659292",
    "posted": "2026-12-22T10:29:35+0000",
-   "hours": 183.9,
+   "hours": 192.0,
    "url": "https://www.instagram.com/reel/DhP1xaaRRBZ/",
    "type": "REELS",
    "title": "もしも寒さへの強さが一発で10倍になったら？",
@@ -404,7 +421,7 @@
   {
    "id": "18121104484832937",
    "posted": "2026-12-22T03:29:24+0000",
-   "hours": 190.9,
+   "hours": 199.0,
    "url": "https://www.instagram.com/reel/DhPFrwIAoXm/",
    "type": "REELS",
    "title": "もしもクリスマスケーキを ひと口ごとに2倍食べられたら？",
@@ -421,7 +438,7 @@
   {
    "id": "18093313748298065",
    "posted": "2026-12-21T20:32:43+0000",
-   "hours": 197.9,
+   "hours": 205.9,
    "url": "https://www.instagram.com/reel/DhOV-7SAeUx/",
    "type": "REELS",
    "title": "もしも福袋が一発で100倍になったら？",
@@ -438,7 +455,7 @@
   {
    "id": "18246023728316804",
    "posted": "2026-12-21T11:06:23+0000",
-   "hours": 207.3,
+   "hours": 215.4,
    "url": "https://www.instagram.com/reel/DhNVJ2NCUGd/",
    "type": "REELS",
    "title": "もしも除夜の鐘が1回つくごとに2倍強くなったら？",
@@ -455,7 +472,7 @@
   {
    "id": "18098741870704448",
    "posted": "2026-12-21T01:18:09+0000",
-   "hours": 217.1,
+   "hours": 225.2,
    "url": "https://www.instagram.com/reel/DhMR3ebtjvf/",
    "type": "REELS",
    "title": "もしもクラッカーが一発で100倍になったら？",
@@ -472,7 +489,7 @@
   {
    "id": "17968100265266888",
    "posted": "2026-12-20T16:34:12+0000",
-   "hours": 225.8,
+   "hours": 233.9,
    "url": "https://www.instagram.com/reel/DhLV6KIgzl5/",
    "type": "REELS",
    "title": "もしも鼻の良さが一発で10倍になったら？",
@@ -489,7 +506,7 @@
   {
    "id": "18133381768657498",
    "posted": "2026-12-20T09:30:31+0000",
-   "hours": 232.9,
+   "hours": 241.0,
    "url": "https://www.instagram.com/reel/DhKlbGsOvX-/",
    "type": "REELS",
    "title": "もしも焼きいもが一発で100倍になったら？",
@@ -506,7 +523,7 @@
   {
    "id": "17980215177171778",
    "posted": "2026-12-20T00:46:24+0000",
-   "hours": 241.6,
+   "hours": 249.7,
    "url": "https://www.instagram.com/reel/DhJpbloS6ep/",
    "type": "REELS",
    "title": "もしも着替えの速さが一発で10倍になったら？",
@@ -523,7 +540,7 @@
   {
    "id": "17921909751550275",
    "posted": "2026-12-19T16:23:35+0000",
-   "hours": 250.0,
+   "hours": 258.1,
    "url": "https://www.instagram.com/reel/DhIv4-sg6Ps/",
    "type": "REELS",
    "title": "もしも冬至のかぼちゃを ひと口ごとに2倍食べられたら？",
@@ -540,7 +557,7 @@
   {
    "id": "18140860660660065",
    "posted": "2026-12-19T09:23:24+0000",
-   "hours": 257.0,
+   "hours": 265.1,
    "url": "https://www.instagram.com/reel/DhH_z5wBxag/",
    "type": "REELS",
    "title": "もしも体の発熱が一発で10倍になったら？",
@@ -557,7 +574,7 @@
   {
    "id": "18126878387282761",
    "posted": "2026-12-19T01:30:31+0000",
-   "hours": 264.9,
+   "hours": 273.0,
    "url": "https://www.instagram.com/reel/DhHJqBAtbsM/",
    "type": "REELS",
    "title": "もしも、くしゃみが1回ごとに2倍強くなったら？",
@@ -574,7 +591,7 @@
   {
    "id": "17896165602456643",
    "posted": "2026-12-18T17:20:19+0000",
-   "hours": 273.1,
+   "hours": 281.1,
    "url": "https://www.instagram.com/reel/DhGRlOBz9Hm/",
    "type": "REELS",
    "title": "もしもポチ袋が一発で100倍の大きさになったら？",
@@ -591,7 +608,7 @@
   {
    "id": "17915682315310703",
    "posted": "2026-12-18T10:00:15+0000",
-   "hours": 280.4,
+   "hours": 288.5,
    "url": "https://www.instagram.com/reel/DhFfNpfBuLQ/",
    "type": "REELS",
    "title": "もしもクリスマスのチキンを ひと口ごとに2倍かじれたら？",
@@ -608,7 +625,7 @@
   {
    "id": "18187557724441363",
    "posted": "2026-12-18T01:44:08+0000",
-   "hours": 288.7,
+   "hours": 296.7,
    "url": "https://www.instagram.com/reel/DhEmdG8BQBT/",
    "type": "REELS",
    "title": "もしも凧が一発で100倍になったら？",
@@ -625,7 +642,7 @@
   {
    "id": "18129671665923337",
    "posted": "2026-12-17T17:47:55+0000",
-   "hours": 296.6,
+   "hours": 304.7,
    "url": "https://www.instagram.com/reel/DhDv9cov5vx/",
    "type": "REELS",
    "title": "もしも息を止められる時間が一発で10倍になったら？",
@@ -642,7 +659,7 @@
   {
    "id": "18255745612309722",
    "posted": "2026-12-17T09:57:18+0000",
-   "hours": 304.4,
+   "hours": 312.5,
    "url": "https://www.instagram.com/reel/DhC6F6pCpul/",
    "type": "REELS",
    "title": "もしも、ろうそくを吹く息が1回ごとに2倍強くなったら？",
@@ -659,7 +676,7 @@
   {
    "id": "18138411844662547",
    "posted": "2026-12-17T02:24:04+0000",
-   "hours": 312.0,
+   "hours": 320.1,
    "url": "https://www.instagram.com/reel/DhCGPABNuT4/",
    "type": "REELS",
    "title": "もしも羽根つきの羽根が一発で100倍になったら？",
@@ -676,7 +693,7 @@
   {
    "id": "18006242571046115",
    "posted": "2026-12-16T20:44:09+0000",
-   "hours": 317.7,
+   "hours": 325.7,
    "url": "https://www.instagram.com/reel/DhBfU44tuwt/",
    "type": "REELS",
    "title": "もしもお雑煮のもちが ひと口ごとに2倍のびたら？",
@@ -693,7 +710,7 @@
   {
    "id": "18137007622828884",
    "posted": "2026-12-16T14:43:42+0000",
-   "hours": 323.7,
+   "hours": 331.7,
    "url": "https://www.instagram.com/reel/DhA2DLyp8OY/",
    "type": "REELS",
    "title": "もしもこたつが一発で100倍の大きさになったら？",
@@ -710,7 +727,7 @@
   {
    "id": "18099595307487685",
    "posted": "2026-12-16T10:19:46+0000",
-   "hours": 328.1,
+   "hours": 336.1,
    "url": "https://www.instagram.com/reel/DhAX4NJJCPa/",
    "type": "REELS",
    "title": "もしも腕ずもうの力が一発で10倍になったら？",
@@ -727,7 +744,7 @@
   {
    "id": "17981973207141101",
    "posted": "2026-12-16T05:44:51+0000",
-   "hours": 332.7,
+   "hours": 340.7,
    "url": "https://www.instagram.com/reel/Dg_4alHtnGJ/",
    "type": "REELS",
    "title": "もしも鏡もちが一発で100倍になったら？",
@@ -744,7 +761,7 @@
   {
    "id": "18016486166770534",
    "posted": "2026-12-15T23:17:07+0000",
-   "hours": 339.1,
+   "hours": 347.2,
    "url": "https://www.instagram.com/reel/Dg_MCpXOv2D/",
    "type": "REELS",
    "title": "もしも拍手の強さが一発で10倍になったら？",
@@ -761,7 +778,7 @@
   {
    "id": "18460880722192938",
    "posted": "2026-12-15T16:30:04+0000",
-   "hours": 345.9,
+   "hours": 354.0,
    "url": "https://www.instagram.com/reel/Dg-dbQoRCv8/",
    "type": "REELS",
    "title": "もしも布団たたきが1回ごとに2倍速くなったら？",
@@ -778,7 +795,7 @@
   {
    "id": "17964949692260678",
    "posted": "2026-12-15T08:56:36+0000",
-   "hours": 353.5,
+   "hours": 361.5,
    "url": "https://www.instagram.com/reel/Dg9pjW-g1Qu/",
    "type": "REELS",
    "title": "もしも泳ぐ速さが一発で10倍になったら？",
@@ -795,7 +812,7 @@
   {
    "id": "18176521960406961",
    "posted": "2026-12-14T19:21:00+0000",
-   "hours": 367.0,
+   "hours": 375.1,
    "url": "https://www.instagram.com/reel/Dg8MOjKv2Hs/",
    "type": "REELS",
    "title": "もしもストローで ひと口ごとに2倍吸えたら？",
@@ -812,7 +829,7 @@
   {
    "id": "17892046332625155",
    "posted": "2026-12-14T10:21:19+0000",
-   "hours": 376.0,
+   "hours": 384.1,
    "url": "https://www.instagram.com/reel/Dg7OeA8h_g5/",
    "type": "REELS",
    "title": "もしも押す力が一発で10倍になったら？",
@@ -829,7 +846,7 @@
   {
    "id": "17984588124134294",
    "posted": "2026-12-14T02:51:25+0000",
-   "hours": 383.5,
+   "hours": 391.6,
    "url": "https://www.instagram.com/reel/Dg6a-PZKTa9/",
    "type": "REELS",
    "title": "もしもぞうきんがけが1往復ごとに2倍速くなったら？",
@@ -846,7 +863,7 @@
   {
    "id": "18322730920304041",
    "posted": "2026-12-13T17:32:45+0000",
-   "hours": 392.9,
+   "hours": 400.9,
    "url": "https://www.instagram.com/reel/Dg5bC-mT36i/",
    "type": "REELS",
    "title": "もしもゆずが一発で100倍になったら？",
@@ -863,7 +880,7 @@
   {
    "id": "18103219652413032",
    "posted": "2026-12-13T09:53:00+0000",
-   "hours": 400.5,
+   "hours": 408.6,
    "url": "https://www.instagram.com/reel/Dg4mbEUNqaB/",
    "type": "REELS",
    "title": "もしも鍋の具が すくうたびに2倍に増えたら？",
@@ -880,7 +897,7 @@
   {
    "id": "18659532895042376",
    "posted": "2026-12-13T03:11:33+0000",
-   "hours": 407.2,
+   "hours": 415.3,
    "url": "https://www.instagram.com/reel/Dg34fX8RmXa/",
    "type": "REELS",
    "title": "もしもクリスマスケーキが一発で100倍になったら？",
@@ -897,7 +914,7 @@
   {
    "id": "17876709924642224",
    "posted": "2026-12-12T18:34:05+0000",
-   "hours": 415.8,
+   "hours": 423.9,
    "url": "https://www.instagram.com/reel/Dg29OTzsTLp/",
    "type": "REELS",
    "title": "もしも雪かきの力が一発で10倍になったら？",
@@ -914,7 +931,7 @@
   {
    "id": "18425166037081760",
    "posted": "2026-12-12T12:08:58+0000",
-   "hours": 422.3,
+   "hours": 430.3,
    "url": "https://www.instagram.com/reel/Dg2RMPpCrEt/",
    "type": "REELS",
    "title": "もしもだるまが一発で100倍になったら？",
@@ -931,7 +948,7 @@
   {
    "id": "18063051332814295",
    "posted": "2026-12-12T04:34:13+0000",
-   "hours": 429.8,
+   "hours": 437.9,
    "url": "https://www.instagram.com/reel/Dg1dJ7bhQ9y/",
    "type": "REELS",
    "title": "もしもキックが一発で10倍速くなったら？",
@@ -948,7 +965,7 @@
   {
    "id": "18068908058757840",
    "posted": "2026-12-11T19:41:58+0000",
-   "hours": 438.7,
+   "hours": 446.8,
    "url": "https://www.instagram.com/reel/Dg0gOoNAP2F/",
    "type": "REELS",
    "title": "もしも白い息が吐くたびに2倍大きくなったら？",
@@ -965,7 +982,7 @@
   {
    "id": "18095552204241122",
    "posted": "2026-12-11T11:38:14+0000",
-   "hours": 446.8,
+   "hours": 454.8,
    "url": "https://www.instagram.com/reel/Dgzo3nQxPCb/",
    "type": "REELS",
    "title": "もしも投げる速さが一発で10倍になったら？",
@@ -982,7 +999,7 @@
   {
    "id": "18122245430071870",
    "posted": "2026-12-11T04:41:45+0000",
-   "hours": 453.7,
+   "hours": 461.8,
    "url": "https://www.instagram.com/reel/Dgy5NxLKyJR/",
    "type": "REELS",
    "title": "もしもそばが すするたびに2倍長くなったら？",
@@ -999,7 +1016,7 @@
   {
    "id": "18139994128787163",
    "posted": "2026-12-10T01:55:04+0000",
-   "hours": 480.5,
+   "hours": 488.5,
    "url": "https://www.instagram.com/reel/DgwBVryRbwU/",
    "type": "REELS",
    "title": "もしもみかんが一発で100倍になったら？",
@@ -1012,23 +1029,6 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 12460,
    "ig_reels_video_view_total_time": 1894021
-  },
-  {
-   "id": "18206314558388165",
-   "posted": "2026-12-09T16:41:19+0000",
-   "hours": 489.7,
-   "url": "https://www.instagram.com/reel/DgvB97AhYqE/",
-   "type": "REELS",
-   "title": "もしも耳の良さが一発で10倍になったら？",
-   "likes": 0,
-   "comments": 0,
-   "views": 139,
-   "reach": 126,
-   "shares": 0,
-   "saved": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 11281,
-   "ig_reels_video_view_total_time": 1398848
   }
  ],
  "benchmarks": [
@@ -1041,7 +1041,7 @@
      "timestamp": "2026-12-19T11:09:53+0000",
      "like_count": 31,
      "comments_count": 1,
-     "view_count": 2166,
+     "view_count": 2167,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DhILztMR5Y8/",
      "title": "もしもクリスマスがなくなったら？"
@@ -1059,7 +1059,7 @@
      "timestamp": "2026-11-10T06:31:02+0000",
      "like_count": 87,
      "comments_count": 0,
-     "view_count": 4243,
+     "view_count": 4244,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfjO2G4M7Yn/",
      "title": "もしも子どもの頃のお母さんの1日が見てたら？"
@@ -1077,7 +1077,7 @@
      "timestamp": "2026-11-06T11:56:33+0000",
      "like_count": 51,
      "comments_count": 0,
-     "view_count": 5990,
+     "view_count": 5998,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfZjHJIyTS-/",
      "title": "もしも宝くじで10億円当たったら？"
@@ -1113,7 +1113,7 @@
      "timestamp": "2026-11-05T13:48:02+0000",
      "like_count": 214,
      "comments_count": 13,
-     "view_count": 34147,
+     "view_count": 34148,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfXLA8RSwU0/",
      "title": "もしも土日がなくなったら？"
@@ -1140,7 +1140,7 @@
      "timestamp": "2026-11-04T09:24:58+0000",
      "like_count": 22,
      "comments_count": 0,
-     "view_count": 3763,
+     "view_count": 3764,
      "media_product_type": "REELS",
      "permalink": "https://www.instagram.com/reel/DfUIL39sT1g/",
      "title": "もしもデジタル機器がなくなったら？"
