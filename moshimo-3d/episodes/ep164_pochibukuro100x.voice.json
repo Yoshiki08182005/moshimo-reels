@@ -1,0 +1,244 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep164_pochibukuro100x_voice/hook.mp3",
+   "dur": 3.128,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.494,
+     "text": "ポチ袋が"
+    },
+    {
+     "t": 1.153,
+     "text": "一発で"
+    },
+    {
+     "t": 1.647,
+     "text": "[100倍]になったら？"
+    }
+   ]
+  },
+  "first": {
+   "file": "ep164_pochibukuro100x_voice/first.mp3",
+   "dur": 5.543,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "ポチ袋は"
+    },
+    {
+     "t": 0.964,
+     "text": "高さ[10センチ]。"
+    },
+    {
+     "t": 2.651,
+     "text": "お年玉は平均"
+    },
+    {
+     "t": 4.097,
+     "text": "[2万366円]。"
+    }
+   ]
+  },
+  "size": {
+   "file": "ep164_pochibukuro100x_voice/size.mp3",
+   "dur": 3.702,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "100倍で"
+    },
+    {
+     "t": 0.974,
+     "text": "高さ[10メートル]。"
+    },
+    {
+     "t": 2.338,
+     "text": "[3階建て]と"
+    },
+    {
+     "t": 3.312,
+     "text": "同じ。"
+    }
+   ]
+  },
+  "room": {
+   "file": "ep164_pochibukuro100x_voice/room.mp3",
+   "dur": 4.085,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "中の広さは"
+    },
+    {
+     "t": 1.202,
+     "text": "[65平米]。"
+    },
+    {
+     "t": 2.163,
+     "text": "[2LDK]に"
+    },
+    {
+     "t": 3.364,
+     "text": "住める。"
+    }
+   ]
+  },
+  "bill": {
+   "file": "ep164_pochibukuro100x_voice/bill.mp3",
+   "dur": 4.322,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1万円札は"
+    },
+    {
+     "t": 1.08,
+     "text": "長さ[16メートル]。"
+    },
+    {
+     "t": 2.593,
+     "text": "路線バスより"
+    },
+    {
+     "t": 3.89,
+     "text": "長い。"
+    }
+   ]
+  },
+  "weight": {
+   "file": "ep164_pochibukuro100x_voice/weight.mp3",
+   "dur": 3.725,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "お札1枚で"
+    },
+    {
+     "t": 1.096,
+     "text": "[1トン]。"
+    },
+    {
+     "t": 1.753,
+     "text": "軽自動車と"
+    },
+    {
+     "t": 2.848,
+     "text": "同じ重さ。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep164_pochibukuro100x_voice/but.mp3",
+   "dur": 1.53,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "wind": {
+   "file": "ep164_pochibukuro100x_voice/wind.mp3",
+   "dur": 5.312,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "風速10メートルで"
+    },
+    {
+     "t": 1.635,
+     "text": "[480キロ]の力。"
+    },
+    {
+     "t": 3.065,
+     "text": "大人8人ごと"
+    },
+    {
+     "t": 4.291,
+     "text": "飛んでいく。"
+    }
+   ]
+  },
+  "mail": {
+   "file": "ep164_pochibukuro100x_voice/mail.mp3",
+   "dur": 3.633,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "郵便で"
+    },
+    {
+     "t": 0.574,
+     "text": "送れない。"
+    },
+    {
+     "t": 1.339,
+     "text": "ゆうパックの"
+    },
+    {
+     "t": 2.486,
+     "text": "上限の[10倍]。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep164_pochibukuro100x_voice/goodbad.mp3",
+   "dur": 5.732,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "いいニュース、"
+    },
+    {
+     "t": 0.955,
+     "text": "お札も"
+    },
+    {
+     "t": 1.529,
+     "text": "[100倍]の大きさ。"
+    },
+    {
+     "t": 3.057,
+     "text": "悪いニュース、"
+    },
+    {
+     "t": 4.012,
+     "text": "金額は"
+    },
+    {
+     "t": 4.586,
+     "text": "[2万円]のまま。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep164_pochibukuro100x_voice/cta.mp3",
+   "dur": 2.658,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.759,
+     "text": "[100倍ポチ袋]、"
+    },
+    {
+     "t": 2.088,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
