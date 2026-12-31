@@ -1,0 +1,254 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep165_toshikoshijump2x_voice/hook.mp3",
+   "dur": 3.546,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.443,
+     "text": "年越しジャンプが"
+    },
+    {
+     "t": 1.625,
+     "text": "1回ごとに"
+    },
+    {
+     "t": 2.364,
+     "text": "[2倍]高くなったら？"
+    }
+   ]
+  },
+  "first": {
+   "file": "ep165_toshikoshijump2x_voice/first.mp3",
+   "dur": 3.866,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1回目は"
+    },
+    {
+     "t": 0.773,
+     "text": "[30センチ]。"
+    },
+    {
+     "t": 1.74,
+     "text": "ふつうの"
+    },
+    {
+     "t": 2.513,
+     "text": "年越しジャンプ。"
+    }
+   ]
+  },
+  "j4": {
+   "file": "ep165_toshikoshijump2x_voice/j4.mp3",
+   "dur": 3.636,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "4回目、"
+    },
+    {
+     "t": 0.779,
+     "text": "[2.4メートル]。"
+    },
+    {
+     "t": 2.078,
+     "text": "天井に"
+    },
+    {
+     "t": 2.857,
+     "text": "[ゴツン]。"
+    }
+   ]
+  },
+  "j10": {
+   "file": "ep165_toshikoshijump2x_voice/j10.mp3",
+   "dur": 4.616,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "10回目は"
+    },
+    {
+     "t": 1.099,
+     "text": "[154メートル]。"
+    },
+    {
+     "t": 2.418,
+     "text": "東京タワーの"
+    },
+    {
+     "t": 3.517,
+     "text": "展望台ごえ。"
+    }
+   ]
+  },
+  "j15": {
+   "file": "ep165_toshikoshijump2x_voice/j15.mp3",
+   "dur": 3.657,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "15回目、"
+    },
+    {
+     "t": 1.045,
+     "text": "[富士山]ごえ。"
+    },
+    {
+     "t": 2.351,
+     "text": "空中に"
+    },
+    {
+     "t": 3.135,
+     "text": "[1分]。"
+    }
+   ]
+  },
+  "j20": {
+   "file": "ep165_toshikoshijump2x_voice/j20.mp3",
+   "dur": 3.91,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "20回目は"
+    },
+    {
+     "t": 1.222,
+     "text": "[157キロ]。"
+    },
+    {
+     "t": 2.444,
+     "text": "[宇宙]で"
+    },
+    {
+     "t": 3.177,
+     "text": "年越し。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep165_toshikoshijump2x_voice/but.mp3",
+   "dur": 1.53,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.34,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "land": {
+   "file": "ep165_toshikoshijump2x_voice/land.mp3",
+   "dur": 2.844,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "10回目の"
+    },
+    {
+     "t": 0.948,
+     "text": "着地は"
+    },
+    {
+     "t": 1.517,
+     "text": "[時速198キロ]。"
+    }
+   ]
+  },
+  "leg": {
+   "file": "ep165_toshikoshijump2x_voice/leg.mp3",
+   "dur": 2.867,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "12回目の"
+    },
+    {
+     "t": 0.956,
+     "text": "踏み切り、"
+    },
+    {
+     "t": 1.72,
+     "text": "足に"
+    },
+    {
+     "t": 2.103,
+     "text": "[92トン]。"
+    }
+   ]
+  },
+  "mochi": {
+   "file": "ep165_toshikoshijump2x_voice/mochi.mp3",
+   "dur": 3.239,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "20回目は"
+    },
+    {
+     "t": 0.9,
+     "text": "お餅"
+    },
+    {
+     "t": 1.26,
+     "text": "[790個]ぶんの"
+    },
+    {
+     "t": 2.519,
+     "text": "エネルギー。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep165_toshikoshijump2x_voice/goodbad.mp3",
+   "dur": 5.138,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "新年の瞬間、"
+    },
+    {
+     "t": 1.117,
+     "text": "[6分間]地球にいない。"
+    },
+    {
+     "t": 3.127,
+     "text": "でも着地は"
+    },
+    {
+     "t": 4.244,
+     "text": "[4キロ西]。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep165_toshikoshijump2x_voice/cta.mp3",
+   "dur": 2.307,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.659,
+     "text": "[このジャンプ]、"
+    },
+    {
+     "t": 1.648,
+     "text": "跳びたい？"
+    }
+   ]
+  }
+ }
+}
