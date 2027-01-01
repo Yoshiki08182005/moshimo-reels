@@ -1432,7 +1432,8 @@
     "紙吹雪の量",
     "中身を数える時間は変わらない"
    ],
-   "arm": "A"
+   "arm": "A",
+   "used": "ep170_otoshidama2x"
   },
   {
    "slug": "nobi2x",
