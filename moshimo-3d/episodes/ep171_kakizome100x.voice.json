@@ -1,0 +1,238 @@
+{
+ "voice": "ja-JP-NanamiNeural",
+ "rate": "+20%",
+ "lines": {
+  "hook": {
+   "file": "ep171_kakizome100x_voice/hook.mp3",
+   "dur": 3.311,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "もしも、"
+    },
+    {
+     "t": 0.451,
+     "text": "書き初めの筆が"
+    },
+    {
+     "t": 1.505,
+     "text": "一発で"
+    },
+    {
+     "t": 1.956,
+     "text": "[100倍]になったら？"
+    }
+   ]
+  },
+  "fude": {
+   "file": "ep171_kakizome100x_voice/fude.mp3",
+   "dur": 4.304,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "25センチの筆が、"
+    },
+    {
+     "t": 1.722,
+     "text": "[25メートル]。"
+    },
+    {
+     "t": 2.798,
+     "text": "[8階建て]のビル。"
+    }
+   ]
+  },
+  "kami": {
+   "file": "ep171_kakizome100x_voice/kami.mp3",
+   "dur": 4.072,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "紙も100倍。"
+    },
+    {
+     "t": 1.357,
+     "text": "半紙1枚で、"
+    },
+    {
+     "t": 2.488,
+     "text": "[テニスコート3面]。"
+    }
+   ]
+  },
+  "moji": {
+   "file": "ep171_kakizome100x_voice/moji.mp3",
+   "dur": 3.71,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "1文字は"
+    },
+    {
+     "t": 0.824,
+     "text": "[15メートル]。"
+    },
+    {
+     "t": 1.855,
+     "text": "[5階建て]と"
+    },
+    {
+     "t": 2.886,
+     "text": "同じ高さ。"
+    }
+   ]
+  },
+  "sumi": {
+   "file": "ep171_kakizome100x_voice/sumi.mp3",
+   "dur": 3.449,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "墨は"
+    },
+    {
+     "t": 0.406,
+     "text": "[5000リットル]。"
+    },
+    {
+     "t": 2.029,
+     "text": "お風呂[25杯]分。"
+    }
+   ]
+  },
+  "mieru": {
+   "file": "ep171_kakizome100x_voice/mieru.mp3",
+   "dur": 1.837,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "字は"
+    },
+    {
+     "t": 0.283,
+     "text": "[2キロ先]からでも"
+    },
+    {
+     "t": 1.413,
+     "text": "読める。"
+    }
+   ]
+  },
+  "but": {
+   "file": "ep171_kakizome100x_voice/but.mp3",
+   "dur": 1.528,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "でも、"
+    },
+    {
+     "t": 0.339,
+     "text": "[落とし穴]がある。"
+    }
+   ]
+  },
+  "omosa": {
+   "file": "ep171_kakizome100x_voice/omosa.mp3",
+   "dur": 4.433,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "重さは100万倍。"
+    },
+    {
+     "t": 2.086,
+     "text": "[20トン]。"
+    },
+    {
+     "t": 3.129,
+     "text": "ゾウ[3頭]分。"
+    }
+   ]
+  },
+  "hito": {
+   "file": "ep171_kakizome100x_voice/hito.mp3",
+   "dur": 3.415,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "持ち上げるのに"
+    },
+    {
+     "t": 1.258,
+     "text": "[500人]。"
+    },
+    {
+     "t": 1.977,
+     "text": "ひと筆で"
+    },
+    {
+     "t": 2.696,
+     "text": "ひと苦労。"
+    }
+   ]
+  },
+  "kamidai": {
+   "file": "ep171_kakizome100x_voice/kamidai.mp3",
+   "dur": 4.634,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "半紙は1枚[10万円]。"
+    },
+    {
+     "t": 2.085,
+     "text": "書き損じ3枚で、"
+    },
+    {
+     "t": 3.707,
+     "text": "[30万円]。"
+    }
+   ]
+  },
+  "goodbad": {
+   "file": "ep171_kakizome100x_voice/goodbad.mp3",
+   "dur": 5.253,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "いいニュース、"
+    },
+    {
+     "t": 0.938,
+     "text": "抱負が[町じゅう]に届く。"
+    },
+    {
+     "t": 2.814,
+     "text": "悪いニュース、"
+    },
+    {
+     "t": 3.752,
+     "text": "[書き損じ]も"
+    },
+    {
+     "t": 4.69,
+     "text": "バレる。"
+    }
+   ]
+  },
+  "cta": {
+   "file": "ep171_kakizome100x_voice/cta.mp3",
+   "dur": 2.125,
+   "chunks": [
+    {
+     "t": 0.0,
+     "text": "それでも、"
+    },
+    {
+     "t": 0.85,
+     "text": "[この筆]、"
+    },
+    {
+     "t": 1.488,
+     "text": "ほしい？"
+    }
+   ]
+  }
+ }
+}
